@@ -1,0 +1,13 @@
+{"ts":"2026-10-14T14:52:11.445Z","event":"load","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:11.625Z","event":"load","phase":"end","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:11.629Z","event":"replicate","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:11.629Z","event":"pca","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:30.037Z","event":"pca","phase":"end","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:30.037Z","event":"knn","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:45.478Z","event":"knn","phase":"end","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:45.478Z","event":"cluster","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:49.145Z","event":"cluster","phase":"end","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:49.145Z","event":"replicate","phase":"end","pid":36,"host":"fc70b1004522","attrs":{"replicate":0,"seed":0,"rss_mb":1030.9}}
+{"ts":"2026-10-14T14:52:49.145Z","event":"write","phase":"start","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:57.057Z","event":"write","phase":"end","pid":36,"host":"fc70b1004522"}
+{"ts":"2026-10-14T14:52:57.057Z","event":"exit","phase":"end","pid":36,"host":"fc70b1004522","attrs":{"replicate":0,"done":1,"reason":"ok"}}
