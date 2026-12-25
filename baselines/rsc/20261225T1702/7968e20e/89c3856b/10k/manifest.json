@@ -1,0 +1,571 @@
+{
+ "id": "baselines-rsc-20261225T1702-10k-20261225T170215",
+ "counters_helper": "/home/ben/sc-brrr-runner/cgperf/cgperf",
+ "started": "2026-12-25T17:02:15+0100",
+ "repo_commit": "169f587e29f8af4cbd2bfd9489738dfbf3c4abf0",
+ "repo_dirty": false,
+ "plan": "runs/.score/baselines-rsc-20261225T1702-10k-20261225T170215.yaml",
+ "plan_sha256": "91b8a26f0afba1539c8ad92e7e7b2ec1e318dcb75f00a67547c6a9f01d4532cc",
+ "filter": {
+  "picks": {
+   "data": {
+    "hao2021_10k": "all"
+   },
+   "pipeline": {
+    "reference": "all",
+    "rsc": "all"
+   },
+   "metrics": {
+    "n_clusters": "all",
+    "contract": "all",
+    "ari": "all"
+   }
+  }
+ },
+ "limits": {
+  "image": "localhost/sc-brrr-base:ob-4e3e526",
+  "default_mem_mb": 6144,
+  "default_runtime": 30,
+  "term_grace_s": 10,
+  "conda_cache": "runs/.conda",
+  "data_cache": "runs/.hf",
+  "cpuset_cpus": null,
+  "cpuset_mems": null,
+  "capabilities": {
+   "cuda": [
+    "--device",
+    "nvidia.com/gpu=all"
+   ]
+  },
+  "counters": {
+   "helper": "../sc-brrr-runner/cgperf/cgperf",
+   "required": true
+  }
+ },
+ "image": "localhost/sc-brrr-base:ob-4e3e526",
+ "image_id": "43430ba9b4ba26d7f851d07cfef189d2ebdcee03416adeb6a8ee2f4f6dc24db7",
+ "ob_version": "OmniBenchmark CLI, version 0.7.0.post6+g4e3e526f3",
+ "data": {
+  "btraven/sc-brrr-hao2021@786bc6a/hao2021_10k.h5ad": "b23a2137bf6bea928dfc8e6e25c3c9dd05ed849c78ad1ed7d2c717bc3ade9ed8"
+ },
+ "host": {
+  "id": "89c3856b",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "kernel": "7.0.0-43-generic",
+  "cpu_count": 128,
+  "memory_total_mb": 511382,
+  "gpus": [
+   {
+    "name": "NVIDIA L4",
+    "driver": "595.112.07",
+    "memory": "23034 MiB"
+   }
+  ]
+ },
+ "jobs": [
+  {
+   "rule": "data_hao2021_10k_1c7ee227",
+   "cores": 2,
+   "mem_mb": 6144,
+   "runtime_min": 30,
+   "capabilities": [],
+   "env": ".envs/huggingface.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 3.1,
+   "started": 1798214542.622,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 2.807222797
+    },
+    "mem_peak_mb": 234.5,
+    "cpu_s": 2.2,
+    "cpu_pressure": 0.002,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.59,
+    "freq_ghz_min": 1.54
+   },
+   "warnings": []
+  },
+  {
+   "rule": "data_hao2021_10k_1c7ee227_pipeline_reference_747f098f",
+   "cores": 8,
+   "mem_mb": 6144,
+   "runtime_min": 20,
+   "capabilities": [],
+   "env": ".envs/scanpy.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 56.4,
+   "started": 1798213468.852,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 56.042020431
+    },
+    "mem_peak_mb": 966.9,
+    "cpu_s": 43.6,
+    "cpu_pressure": 0.002,
+    "throttled_s": 0.8,
+    "nr_throttled": 2,
+    "freq_ghz_mean": 1.54,
+    "freq_ghz_min": 1.5
+   },
+   "cached": "a71361bc2efb58c2",
+   "cached_from": "baselines-rsc-20261225T1639-10k-20261225T163905",
+   "denet": {
+    "rss_peak_mb": 599.1,
+    "cpu_s": 41.1,
+    "threads_peak": 23,
+    "samples": 78,
+    "vram_peak_mb": null
+   },
+   "module": {
+    "exit": {
+     "replicate": 19,
+     "done": 20,
+     "reason": "ok"
+    },
+    "replicate_rss_mb": [
+     572.9,
+     572.8,
+     574.0,
+     572.4,
+     574.0,
+     575.4,
+     572.4,
+     574.0,
+     574.0,
+     572.4,
+     574.0,
+     574.0,
+     572.4,
+     574.0,
+     574.0,
+     572.4,
+     574.0,
+     574.0,
+     573.4,
+     575.0
+    ]
+   },
+   "creep": {
+    "mb_per_replicate": 0.1,
+    "sd": 1.5,
+    "n": 18
+   },
+   "warnings": []
+  },
+  {
+   "rule": "data_hao2021_10k_1c7ee227_pipeline_rsc_398fc907",
+   "cores": 8,
+   "mem_mb": 6144,
+   "runtime_min": 20,
+   "capabilities": [
+    "cuda"
+   ],
+   "env": ".envs/rapids.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 25.3,
+   "started": 1798214545.986,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 24.972434296
+    },
+    "mem_peak_mb": 1645.4,
+    "cpu_s": 27.4,
+    "cpu_pressure": 0.001,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.55,
+    "freq_ghz_min": 1.52
+   },
+   "denet": {
+    "rss_peak_mb": 2335.4,
+    "cpu_s": 23.7,
+    "threads_peak": 40,
+    "samples": 46,
+    "vram_peak_mb": 924.9
+   },
+   "module": {
+    "exit": {
+     "replicate": 5,
+     "done": 6,
+     "reason": "ok"
+    },
+    "replicate_rss_mb": [
+     2334.8,
+     2325.4,
+     2325.4,
+     2335.4,
+     2335.4,
+     2325.7
+    ]
+   },
+   "creep": {
+    "mb_per_replicate": 0.1,
+    "sd": 8.0,
+    "n": 4
+   },
+   "warnings": []
+  },
+  {
+   "rule": "data_hao2021_10k_1c7ee227_pipeline_rsc_67dc960d",
+   "cores": 8,
+   "mem_mb": 6144,
+   "runtime_min": 20,
+   "capabilities": [
+    "cuda"
+   ],
+   "env": ".envs/rapids.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 24.9,
+   "started": 1798214571.388,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 24.54446887
+    },
+    "mem_peak_mb": 1638.7,
+    "cpu_s": 26.8,
+    "cpu_pressure": 0.001,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.57,
+    "freq_ghz_min": 1.51
+   },
+   "denet": {
+    "rss_peak_mb": 2344.4,
+    "cpu_s": 22.7,
+    "threads_peak": 40,
+    "samples": 45,
+    "vram_peak_mb": 802.9
+   },
+   "module": {
+    "exit": {
+     "replicate": 4,
+     "done": 5,
+     "reason": "ok"
+    },
+    "replicate_rss_mb": [
+     2334.6,
+     2325.1,
+     2325.1,
+     2335.0,
+     2335.0
+    ]
+   },
+   "creep": {
+    "mb_per_replicate": 3.3,
+    "sd": 5.7,
+    "n": 3
+   },
+   "warnings": []
+  },
+  {
+   "rule": "metrics_n_clusters_hao2021_10k_default",
+   "cores": 2,
+   "mem_mb": 6144,
+   "runtime_min": 30,
+   "capabilities": [],
+   "env": ".envs/scanpy.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 3.1,
+   "started": 1798214596.366,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 2.799221304
+    },
+    "mem_peak_mb": 217.8,
+    "cpu_s": 2.2,
+    "cpu_pressure": 0.002,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.58,
+    "freq_ghz_min": 1.53
+   },
+   "warnings": []
+  },
+  {
+   "rule": "metrics_contract_hao2021_10k_default",
+   "cores": 2,
+   "mem_mb": 6144,
+   "runtime_min": 30,
+   "capabilities": [],
+   "env": ".envs/scanpy.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 6.6,
+   "started": 1798214599.55,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 6.297033496
+    },
+    "mem_peak_mb": 272.3,
+    "cpu_s": 5.9,
+    "cpu_pressure": 0.002,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.56,
+    "freq_ghz_min": 1.53
+   },
+   "warnings": []
+  },
+  {
+   "rule": "metrics_ari_hao2021_10k_default",
+   "cores": 2,
+   "mem_mb": 6144,
+   "runtime_min": 30,
+   "capabilities": [],
+   "env": ".envs/scanpy.yaml",
+   "exit": 0,
+   "oom_killed": false,
+   "timed_out": false,
+   "sigterm": false,
+   "wall_s": 3.2,
+   "started": 1798214606.243,
+   "cgroup": {
+    "counters": {
+     "cache_misses": 0,
+     "cache_refs": 0,
+     "cpus": 16,
+     "cycles": 0,
+     "instructions": 0,
+     "seconds": 2.89660004
+    },
+    "mem_peak_mb": 217.9,
+    "cpu_s": 2.7,
+    "cpu_pressure": 0.003,
+    "throttled_s": 0.0,
+    "nr_throttled": 0,
+    "freq_ghz_mean": 1.59,
+    "freq_ghz_min": 1.55
+   },
+   "warnings": []
+  }
+ ],
+ "perf_hw": {
+  "paranoid": 4,
+  "available": false,
+  "reason": "Operation not permitted"
+ },
+ "setup_exit": 0,
+ "envs": {
+  ".envs/huggingface.yaml": {
+   "size_mb": 219.5,
+   "conda_packages": 46,
+   "pip_packages": 0,
+   "prefix": "f1b025325ead79ae0ee736552b9d078e_"
+  },
+  ".envs/rapids.yaml": {
+   "size_mb": 6039.5,
+   "conda_packages": 29,
+   "pip_packages": 140,
+   "prefix": "467bb156e31ea1d968d850e9b30f68e7_"
+  },
+  ".envs/scanpy.yaml": {
+   "size_mb": 1085.5,
+   "conda_packages": 154,
+   "pip_packages": 2,
+   "prefix": "f3a4b6b6c6f42b76fc6975c41dc7c3d4_"
+  }
+ },
+ "outputs": {
+  ".metadata/benchmark.yaml": "2d8dcf8199f587b2ee905f92b7833b02d305d128fecac567ef61188b76a959b7",
+  ".metadata/manifest.json": "f493a51748f36c08e859ae3bb34c46516c4154f4117c3cd622d7f44cd62ef63a",
+  ".metadata/modules.txt": "f3921c5617a718cd431fe7fb95413581ed72326a9e069f820e829ca5a8c6008e",
+  "Snakefile": "42d8abff4caa60403ff3e8389a87ddb30274cbfa0f25826560e6f164da8f242d",
+  "data/hao2021_10k/.1c7ee227/hao2021_10k.h5ad": "b23a2137bf6bea928dfc8e6e25c3c9dd05ed849c78ad1ed7d2c717bc3ade9ed8",
+  "data/hao2021_10k/.1c7ee227/parameters.json": "993a432ff21974b8f891db1067e0d1f8d217ae4ca78d1fec1dec13c14772da7c",
+  "data/hao2021_10k/.1c7ee227/performance.txt": "ae381655aca7192902083b03d1bed638146ecd4c3e511b06b656f6b29a357a93",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/denet.jsonl": "8cba9f887c149f54436e5873fe94f679e45e58f4e443372f51088253f8941746",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/module.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/obkit-events.jsonl": "ac04ae3882eaa6cd3df1fae195038a69e4b363eb89ed0dcba29bf21b5f7f8785",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/parameters.json": "ddbd2b75e138eec403cd407347c69f1004e98a0b9b885551b802dbe5d87e96bb",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/performance.txt": "8f73e260e4e60d7561cca8e4939d8d46cd8ce416bb8c9840f2efd4f58720152f",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/reference_clusters.tsv": "b515a82dbc0f73255e76402e485ed2313064d5d74ec64d8f46fa21946b4489d4",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep0/reference_clusters.tsv": "b515a82dbc0f73255e76402e485ed2313064d5d74ec64d8f46fa21946b4489d4",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep0/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep0/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep1/reference_clusters.tsv": "f46b5d7c7f74fba93e588c1399791e9c73fa31c7643a494a8d34c9a7724a8e4e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep1/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep1/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep10/reference_clusters.tsv": "a29b4b7e54c4ef21df2c71adee8efd1cbb082502852bd9bd74fb257f031408da",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep10/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep10/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep11/reference_clusters.tsv": "f063a3be5f89c7afe78611ffdde0dee30a36ab7f15649f3c707c6a7ec6a7649b",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep11/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep11/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep12/reference_clusters.tsv": "d5ff6ca0c1d634a1d56455724dae58f73ff38196dbb88562ac5a2f182bf174b6",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep12/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep12/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep13/reference_clusters.tsv": "8b95ad289562883ec9f9bc6f389adae11951836a3d9f7c9456adacc46d1e2d84",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep13/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep13/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep14/reference_clusters.tsv": "adf60067d60579e4338f591e7892f23d215e496d9d4610a4098e4f3c8eb7b7e2",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep14/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep14/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep15/reference_clusters.tsv": "5a4fa7c62a57c07a33b44c4f8d617423c8c6e35343b91d47db4c8bf1ba5de2d2",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep15/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep15/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep16/reference_clusters.tsv": "97866c03251bf755afcbd601bc2177613bb4c0baa510816ddf5b9cd8df1984b2",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep16/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep16/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep17/reference_clusters.tsv": "b6672d82f56a3c374bb631ead669a385bcafb11aab011d7923d85a9280540c6e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep17/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep17/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep18/reference_clusters.tsv": "99123b640731b3ee96bb73358097e0d86f0f6080a0d28d6adc1a91f1b9d9a39c",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep18/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep18/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep19/reference_clusters.tsv": "1f3a7eb51db0fa72001002c6b9ce1be03fe48f945ffc699667455c80b5af5ac1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep19/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep19/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep2/reference_clusters.tsv": "31f9eac46e120e7ff8769d1665cea27a259f33ad8b89d2a92178c6475f504947",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep2/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep2/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep3/reference_clusters.tsv": "2c90938e3fd1c560086e67a1bf3245f5fd4b674e6615d96bc01899cbd5c96e06",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep3/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep3/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep4/reference_clusters.tsv": "cef0d2afc740489899725003a7ae151362e46cef13c46414cfdcd7a5036bd069",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep4/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep4/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep5/reference_clusters.tsv": "acfde4b6896595fec656feae1ba3248aac60252162af7817d448a35e7ec03674",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep5/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep5/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep6/reference_clusters.tsv": "589a313ce3b1ea47b05d22a938cb9197e2b99c302df739a9e34738eaebf4d91a",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep6/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep6/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep7/reference_clusters.tsv": "3bfe7f86f26c9e06e8a92aa3b93df07f2d042310ed7c601a247afd8249aa41c8",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep7/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep7/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep8/reference_clusters.tsv": "b8bb87b2547f1d9e13f076707c9a07ea50af1ba19f0a45734d83823b193160ce",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep8/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep8/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep9/reference_clusters.tsv": "5440c3855f782f5ad0bc90b55ed9ad2eee84a1e4d507a5335b7175e536682b58",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep9/reference_embedding.tsv": "43e279f6ceebe837824946e8b168f76b36205514f989b1d67b183b4a9b57c55e",
+  "data/hao2021_10k/.1c7ee227/pipeline/reference/.747f098f/rep9/reference_neighbors.h5": "840d91413ff564d5f19c5af62bb95fb81c1f1d75dcde9da879e4c1a314afc2f1",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/.fuse/warmup/obkit-events.jsonl": "e12f899a7a7d85bdd4afc34dad0ce42dc246a2a81f6fd88aec4c9fe17b40a6b3",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/.fuse/warmup/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/.fuse/warmup/rsc_embedding.tsv": "2770c00e83c718588ccc74a49f0d2acfc167727c87098540ce2f09555d0cc5e8",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/.fuse/warmup/rsc_loadings.tsv": "4266d3284ae0892e03f18b112d02d739b3552b60f4a056813608aec59d776e90",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/.fuse/warmup/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/denet.jsonl": "7f7bf897e9b1abc339020b1198d8fa8edb61130e3169c11521f47bbbf252ac2b",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/module.log": "8e3888499dac2e1a17597a29f5650b9d2c7c473924599c75d492d8e8b0ad2332",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/obkit-events.jsonl": "2b6ef1c9a7a687bb6b47239546a3a73552f98ff6197e8a02477b21d1bb6a3d53",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/parameters.json": "f6226129264e637081ea3806ed0b0e269e15aa22503e890c1166d520b4afe237",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/performance.txt": "8664da723607d5cd2b1987751fdc3cec7b47d93e9e9bf4c5f45346e5ab5a71c9",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep0/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep0/rsc_embedding.tsv": "f157c9389cb589242eedff22aedbc4a86c6cc3502e0d41d24cb96ede7d1b67ae",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep0/rsc_loadings.tsv": "a156921001614c2b3cb9c41e3db7e0b427a1d0d5925a6b2d5b7e01162231e05d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep0/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep1/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep1/rsc_embedding.tsv": "fa64282a1ac88bc5f6dfc05a1508569a82a2e8ccd8ad085803c729a968d3b36d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep1/rsc_loadings.tsv": "cad947250961d22ed2e7acdce252fd47f973dce3c2a6c5244430e9af085873d7",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep1/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep2/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep2/rsc_embedding.tsv": "0a5c6e9d7f85c2d2f711ff1f3d3925c03a3a3917668825e0426cc322c2624b62",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep2/rsc_loadings.tsv": "b1a7cdafe766e1e09d2256b2c2030e6e6cea44dc8f2155ecf6993d457486790b",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep2/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep3/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep3/rsc_embedding.tsv": "711883bc9e9db69bbcf2b11838f21788fe7bc1fdd92fa9769792a2cd5d30d37a",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep3/rsc_loadings.tsv": "b7804c1ab0960062fdf658327699f3dd0dfcf5467fe4412820f534f4b3a54878",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep3/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep4/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep4/rsc_embedding.tsv": "e53fff658e16cf820fef47438b2caef06a907a9f7d049d422fc0ccd4225625ea",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep4/rsc_loadings.tsv": "27d1683fdfe10dce1e62519907140551fa00756e289a84ab00531090a72ca562",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep4/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep5/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep5/rsc_embedding.tsv": "e6b1f21fdfd838a824b8c6bec141f7be8015ef83eed75dfbe788c72996a32aa7",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep5/rsc_loadings.tsv": "eb93e05f72f93e9cde878b98a4e32665828a87875cab8e1aa30efe9888fdcc7f",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rep5/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rsc_clusters.tsv": "a8b191e04e9383406fbeac9aadd76423ddc17c4cfd254ab343fcf3781dcb1145",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rsc_embedding.tsv": "f157c9389cb589242eedff22aedbc4a86c6cc3502e0d41d24cb96ede7d1b67ae",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.398fc907/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/.fuse/warmup/obkit-events.jsonl": "b43995e6d76dc9d587cbb71a1118ac4d08690c6e51dbbae24c549e298d9e0e44",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/.fuse/warmup/rsc_clusters.tsv": "026689791ee3dff8056b9f61f331e17a616b5b3ce39ed5ce7e6599765a4fe9e2",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/.fuse/warmup/rsc_embedding.tsv": "37f67eee91e2f386ca8819f634963328069d3282825aa38127743d45a6539b7f",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/.fuse/warmup/rsc_loadings.tsv": "7b968cc0c20538356badaf10ca75d6c73d6d41b0cf1f2ca0c45f5b9bc14943b2",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/.fuse/warmup/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/denet.jsonl": "6018a4c72a6d8f1dbb08a89ba8b80e12acaf330323b7ee7f47e0b7054f9a6818",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/module.log": "44a9ee436d995d4bc01ffddd4ada4ee28558d48f4c3dd7179de68cc649ca822c",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/obkit-events.jsonl": "d54a6de04f0ddd41fcded713ffb3f30746bbf9c947cbfc5d4f0285b5fee171b1",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/parameters.json": "12a2381133cfec0cfb488b72535d82a85907519d498f6cf012cc2ffa3f8fd03c",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/performance.txt": "4bc0acb9c586264808edc01175140095735f0b1dfe31dc92d6ed6088b5281650",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep0/rsc_clusters.tsv": "026689791ee3dff8056b9f61f331e17a616b5b3ce39ed5ce7e6599765a4fe9e2",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep0/rsc_embedding.tsv": "724a0040904a9f2f29a51670dfdb8bbbed1e0db1f7573061df22beb475c04dfc",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep0/rsc_loadings.tsv": "27faac2feaf4a92c89e83a0b2e5ba4ce9d3ca08aab60023d19a5a384b0846673",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep0/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep1/rsc_clusters.tsv": "4fc1b2a34a6e1f9ea08d22d15431fd6e14d858613fcccf9e0e78f5b09bfc6d15",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep1/rsc_embedding.tsv": "2950b3f49a2eb9ce5c9931e1d15824b76853090bdd0ae3d6dd54c5b0a1dc59e9",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep1/rsc_loadings.tsv": "9a4f778c27ce004eacc3ab328de8c86a6b78e55d64fb6fe5749141285df9dada",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep1/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep2/rsc_clusters.tsv": "3086efa42f042c4914c237175cfccd75cf65480a40c48155911819817cb3fad7",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep2/rsc_embedding.tsv": "b74b791526b95f3dd6ac95b0910256e851a91b920152ff7ee9771fff80646d2d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep2/rsc_loadings.tsv": "4e5477098ee2c2871ce5e637ae2f6f9fb774b0ad3cc27d5ac35eef6366f62ad8",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep2/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep3/rsc_clusters.tsv": "72ce98b756c48d265a87028712ca8169545cd0616c47f19f6a84b98ac48b20ab",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep3/rsc_embedding.tsv": "726c92732f50b06a6c09ba5d163c4ae64261142231448963ceb9770926cb20e8",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep3/rsc_loadings.tsv": "dc9ce663f1ed779ba74241e044a0e0b94f2775a092bf2c497a3d4747135170a2",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep3/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep4/rsc_clusters.tsv": "5b924fb88395b4a5872616023e5147019d085431c324c1751d44ac0dcf67204c",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep4/rsc_embedding.tsv": "8b98fcbc2e02bde8e24b7652271fe782151d37d78bbb6782141e95de72c22e2d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep4/rsc_loadings.tsv": "28638ada0afdd23e524d7fc9e980a05686a07555035596ebb725d53df8b2bb03",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rep4/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rsc_clusters.tsv": "026689791ee3dff8056b9f61f331e17a616b5b3ce39ed5ce7e6599765a4fe9e2",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rsc_embedding.tsv": "724a0040904a9f2f29a51670dfdb8bbbed1e0db1f7573061df22beb475c04dfc",
+  "data/hao2021_10k/.1c7ee227/pipeline/rsc/.67dc960d/rsc_neighbors.h5": "00928c1a2ebeaebc1b4816e22c953dc47b7096708e37e352efebb98aec06717d",
+  "metrics/hao2021_10k/ari/.default/ari_metrics.jsonl": "7c4e791978486647456de3c12655938073744bf62c5f2a86de3c2f2916fb2ad5",
+  "metrics/hao2021_10k/ari/.default/lineage.json": "e9cd44b6d8b74d4cf64b3191ab2a63f39423421c579b7bbd1fa0050968a4f01a",
+  "metrics/hao2021_10k/contract/.default/contract_metrics.jsonl": "1e73d43b1bee52489691315e764a7d58d397e071bc580ea8ba1040decefeac0d",
+  "metrics/hao2021_10k/contract/.default/lineage.json": "f041afa4a464119e3e4503d65a630234353273ad44ad0faf94fd17c4484dda4f",
+  "metrics/hao2021_10k/n_clusters/.default/lineage.json": "f2d522b24517366a3549c07132a38fe97a226c7dd344fa519f20e12e6d57e26b",
+  "metrics/hao2021_10k/n_clusters/.default/n_clusters_metrics.jsonl": "27bc1f41eb2a661391562d0e1ac2ef7480d361421b757a407a82cecb5556e07e"
+ },
+ "ended": "2026-12-25T17:03:30+0100"
+}
