@@ -1,0 +1,1 @@
+{"module": "https://github.com/omni-scrna/brisc@d23d0623f3dc0a94eb654de84369c352e72fc76e", "n_components": 50, "n_neighbors": 15, "pca_scale": "False", "random_seed": 0, "replicates": 6, "resolution": 1.0, "seed_stride": 0, "stages": "pca=pca.py,knn=knn.py,cluster=cluster.py", "warmup_cells": 10000000}

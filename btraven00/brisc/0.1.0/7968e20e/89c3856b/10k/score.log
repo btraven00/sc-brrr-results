@@ -1,0 +1,41 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_brisc_fb8b54d2 (8 cores, 6144 MB, 5 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_brisc_5e099b03 (8 cores, 6144 MB, 5 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.3s      820 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 41.8s      922 / 6144   MB    594MB     +0.2 MB    1.1GB
+pipeline_brisc_fb8b54d2                      ok                  8.0s      610 / 6144   MB    396MB     +0.1 MB    994MB
+pipeline_brisc_5e099b03                      ok                  7.1s      595 / 6144   MB    395MB     +0.8 MB    994MB
+metrics_n_clusters_hao2021_10k_default       ok                  3.1s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.3s      272 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.4s      218 / 6144   MB      0MB           -    1.1GB
+7/7 jobs ok -> <repo>/runs/btraven00-brisc-0.1.0-10k-20261225T183622/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ brisc     ┆ 13  ┆ 0.755084 │
+│ cluster_count_error    ┆ brisc     ┆ 13  ┆ 7.0      │
+│ contract_ok            ┆ brisc     ┆ 39  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 2.8      │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ brisc     ┆ 2   ┆ 3.84     │
+│ walltime_s             ┆ brisc     ┆ 11  ┆ 0.448    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.416    │
+│ warmup_step_walltime_s ┆ brisc     ┆ 6   ┆ 0.158    │
+│ warmup_walltime_s      ┆ brisc     ┆ 2   ┆ 0.4705   │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-brisc-0.1.0-10k-20261225T183622/results/metrics.parquet
+btraven00/brisc 0.1.0 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-brisc-0.1.0-10k-20261225T183622)
+OUTCOME {"outcome": "ok", "reason": "btraven00/brisc 0.1.0 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-brisc-0.1.0-10k-20261225T183622)", "result": "btraven00/brisc/0.1.0/7968e20e/89c3856b/10k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-brisc-0.1.0-10k-20261225T183622", "log": "<repo>/runs/btraven00-brisc-0.1.0-10k-20261225T183622/runner.log"}
