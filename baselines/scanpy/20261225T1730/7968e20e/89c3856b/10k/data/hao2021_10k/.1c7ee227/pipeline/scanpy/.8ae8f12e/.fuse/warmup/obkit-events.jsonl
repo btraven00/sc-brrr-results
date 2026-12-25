@@ -1,0 +1,13 @@
+{"ts":"2026-12-25T16:32:02.162Z","event":"stage:pca","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:02.972Z","event":"load","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:02.997Z","event":"load","phase":"end","pid":36,"host":"056ad21331ca","attrs":{"n_cells":9999,"n_genes":1991}}
+{"ts":"2026-12-25T16:32:02.997Z","event":"pca","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:04.989Z","event":"pca","phase":"end","pid":36,"host":"056ad21331ca","attrs":{"solver":"arpack","n_components":50}}
+{"ts":"2026-12-25T16:32:04.989Z","event":"write","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:04.990Z","event":"write","phase":"end","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:04.990Z","event":"stage:pca","phase":"end","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:04.990Z","event":"stage:knn","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:28.843Z","event":"stage:knn","phase":"end","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:28.843Z","event":"stage:cluster","phase":"start","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:29.067Z","event":"stage:cluster","phase":"end","pid":36,"host":"056ad21331ca"}
+{"ts":"2026-12-25T16:32:29.067Z","event":"warmup","phase":"end","pid":36,"host":"056ad21331ca"}
