@@ -1,0 +1,41 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_rsc_398fc907 (8 cores, 6144 MB, 20 min) ... FAILED (exit 127)
+data_hao2021_10k_1c7ee227_pipeline_rsc_67dc960d (8 cores, 6144 MB, 20 min) ... FAILED (exit 127)
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... FAILED (exit 1)
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... FAILED (exit 1)
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... FAILED (exit 1)
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  7.5s      220 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 56.4s      967 / 6144   MB    599MB     +0.1 MB    1.1GB
+pipeline_rsc_398fc907                        exit 127            0.1s        0 / 6144   MB      0MB           -    5.9GB
+pipeline_rsc_67dc960d                        exit 127            0.1s        0 / 6144   MB      0MB           -    5.9GB
+metrics_n_clusters_hao2021_10k_default       exit 1              1.1s      105 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         exit 1              1.0s      113 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              exit 1              1.0s      108 / 6144   MB      0MB           -    1.1GB
+2/7 jobs ok -> <repo>/runs/baselines-rsc-20261225T1639-10k-20261225T163905/results
+shape: (19, 4)
+┌──────────────────┬─────────────┬─────┬────────┐
+│ metric           ┆ method      ┆ n   ┆ median │
+│ ---              ┆ ---         ┆ --- ┆ ---    │
+│ str              ┆ str         ┆ u32 ┆ f64    │
+╞══════════════════╪═════════════╪═════╪════════╡
+│ cpu_s            ┆ null        ┆ 5   ┆ 0.5    │
+│ cpu_s            ┆ hao2021_10k ┆ 1   ┆ 2.3    │
+│ cpu_s            ┆ reference   ┆ 1   ┆ 43.6   │
+│ env_packages     ┆ null        ┆ 5   ┆ 156.0  │
+│ env_packages     ┆ hao2021_10k ┆ 1   ┆ 46.0   │
+│ …                ┆ …           ┆ …   ┆ …      │
+│ mem_peak_mb      ┆ reference   ┆ 1   ┆ 966.9  │
+│ memory_growth_mb ┆ reference   ┆ 1   ┆ 0.1    │
+│ rss_peak_mb      ┆ reference   ┆ 1   ┆ 599.1  │
+│ step_walltime_s  ┆ reference   ┆ 60  ┆ 0.0    │
+│ walltime_s       ┆ reference   ┆ 20  ┆ 0.4145 │
+└──────────────────┴─────────────┴─────┴────────┘
+117 records -> <repo>/runs/baselines-rsc-20261225T1639-10k-20261225T163905/results/metrics.parquet
+baselines/rsc 20261225T1639 (11a3cd3) plan 7968e20e host 89c3856b 10k: failed jobs (run baselines-rsc-20261225T1639-10k-20261225T163905)
+OUTCOME {"outcome": "jobs_failed", "reason": "baselines/rsc 20261225T1639 (11a3cd3) plan 7968e20e host 89c3856b 10k: failed jobs (run baselines-rsc-20261225T1639-10k-20261225T163905)", "result": "baselines/rsc/20261225T1639/7968e20e/89c3856b/10k", "plan": "7968e20e", "host": "89c3856b", "run": "baselines-rsc-20261225T1639-10k-20261225T163905", "log": "<repo>/runs/baselines-rsc-20261225T1639-10k-20261225T163905/runner.log"}
