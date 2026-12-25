@@ -1,0 +1,43 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (8694568116c01418, run baselines-rsc-20261225T1720-100k-20261225T172021): not run again
+data_hao2021_100k_b25cafc4_pipeline_scanpy_5c11ad84 (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_scanpy_8ae8f12e (8 cores, 6144 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.3s      820 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                443.6s     4276 / 6144   MB   1478MB     +0.8 MB    1.1GB
+pipeline_scanpy_5c11ad84                     ok                219.0s     3334 / 6144   MB   1731MB    +13.9 MB    1.1GB
+pipeline_scanpy_8ae8f12e                     ok                185.7s     3268 / 6144   MB   1684MB     +1.8 MB    1.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.2s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 30.4s      409 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.8s      271 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_reference_747f098f: memory grows 0.8 ± 1.3 MB per replicate; cap (6144 MB) in ~6663 more
+WARNING data_hao2021_100k_b25cafc4_pipeline_scanpy_8ae8f12e: memory grows 1.8 ± 0.9 MB per replicate; cap (6144 MB) in ~2852 more
+7/7 jobs ok -> <repo>/runs/baselines-scanpy-20261225T1737-100k-20261225T173742/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ scanpy    ┆ 13  ┆ 0.914518 │
+│ cluster_count_error    ┆ scanpy    ┆ 13  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ contract_ok            ┆ scanpy    ┆ 39  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 10.1     │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ scanpy    ┆ 2   ┆ 55.94    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 14.0695  │
+│ walltime_s             ┆ scanpy    ┆ 11  ┆ 25.934   │
+│ warmup_step_walltime_s ┆ scanpy    ┆ 6   ┆ 17.6825  │
+│ warmup_walltime_s      ┆ scanpy    ┆ 2   ┆ 52.314   │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/baselines-scanpy-20261225T1737-100k-20261225T173742/results/metrics.parquet
+baselines/scanpy 20261225T1737 (11a3cd3) plan 7968e20e host 89c3856b 100k: ok (run baselines-scanpy-20261225T1737-100k-20261225T173742)
+OUTCOME {"outcome": "ok", "reason": "baselines/scanpy 20261225T1737 (11a3cd3) plan 7968e20e host 89c3856b 100k: ok (run baselines-scanpy-20261225T1737-100k-20261225T173742)", "result": "baselines/scanpy/20261225T1737/7968e20e/89c3856b/100k", "plan": "7968e20e", "host": "89c3856b", "run": "baselines-scanpy-20261225T1737-100k-20261225T173742", "log": "<repo>/runs/baselines-scanpy-20261225T1737-100k-20261225T173742/runner.log"}
