@@ -1,0 +1,44 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_bixverse_77bf0fdd (8 cores, 6144 MB, 5 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_bixverse_d2d7b313 (8 cores, 6144 MB, 5 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.1s      824 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                433.9s     4289 / 6144   MB   1485MB     +0.8 MB    1.1GB
+pipeline_bixverse_77bf0fdd                   ok                 89.5s     6144 / 6144   MB   5724MB    +22.2 MB    2.1GB
+pipeline_bixverse_d2d7b313                   ok                 80.1s     6144 / 6144   MB   5855MB     +6.0 MB    2.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.0s      227 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 35.7s     1841 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.8s      267 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_reference_747f098f: memory grows 0.8 ± 0.9 MB per replicate; cap (6144 MB) in ~6368 more
+WARNING data_hao2021_100k_b25cafc4_pipeline_bixverse_77bf0fdd: memory peak 6144 MB is 100% of the cap
+WARNING data_hao2021_100k_b25cafc4_pipeline_bixverse_d2d7b313: memory peak 6144 MB is 100% of the cap
+7/7 jobs ok -> <repo>/runs/btraven00-bixverse-0.1.2-100k-20261225T234311/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ bixverse  ┆ 13  ┆ 0.810109 │
+│ cluster_count_error    ┆ bixverse  ┆ 13  ┆ 2.0      │
+│ contract_ok            ┆ bixverse  ┆ 39  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 10.1     │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ bixverse  ┆ 2   ┆ 21.615   │
+│ walltime_s             ┆ bixverse  ┆ 11  ┆ 8.917    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.672   │
+│ warmup_step_walltime_s ┆ bixverse  ┆ 6   ┆ 2.2815   │
+│ warmup_walltime_s      ┆ bixverse  ┆ 2   ┆ 13.112   │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-bixverse-0.1.2-100k-20261225T234311/results/metrics.parquet
+btraven00/bixverse 0.1.2 (9cb50ec) plan 7968e20e host 89c3856b 100k: ok (run btraven00-bixverse-0.1.2-100k-20261225T234311)
+OUTCOME {"outcome": "ok", "reason": "btraven00/bixverse 0.1.2 (9cb50ec) plan 7968e20e host 89c3856b 100k: ok (run btraven00-bixverse-0.1.2-100k-20261225T234311)", "result": "btraven00/bixverse/0.1.2/7968e20e/89c3856b/100k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-bixverse-0.1.2-100k-20261225T234311", "log": "<repo>/runs/btraven00-bixverse-0.1.2-100k-20261225T234311/runner.log"}
