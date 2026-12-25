@@ -1,0 +1,42 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_bixverse_77bf0fdd (8 cores, 6144 MB, 5 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_bixverse_d2d7b313 (8 cores, 6144 MB, 5 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.3s      817 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 40.0s      924 / 6144   MB    601MB     +0.4 MB    1.1GB
+pipeline_bixverse_77bf0fdd                   ok                 16.0s     1431 / 6144   MB   1066MB    +20.6 MB    2.1GB
+pipeline_bixverse_d2d7b313                   ok                 14.7s     1408 / 6144   MB   1144MB    +23.3 MB    2.1GB
+metrics_n_clusters_hao2021_10k_default       ok                  3.1s      217 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.6s      290 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.4s      217 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_10k_1c7ee227_pipeline_bixverse_77bf0fdd: memory grows 20.6 ± 19.7 MB per replicate; cap (6144 MB) in ~260 more
+7/7 jobs ok -> <repo>/runs/btraven00-bixverse-0.1.2-10k-20261225T233614/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ bixverse  ┆ 13  ┆ 0.895023 │
+│ cluster_count_error    ┆ bixverse  ┆ 13  ┆ 2.0      │
+│ contract_ok            ┆ bixverse  ┆ 39  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 2.8      │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ bixverse  ┆ 2   ┆ 7.585    │
+│ walltime_s             ┆ bixverse  ┆ 11  ┆ 0.935    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.4005   │
+│ warmup_step_walltime_s ┆ bixverse  ┆ 6   ┆ 0.384    │
+│ warmup_walltime_s      ┆ bixverse  ┆ 2   ┆ 4.035    │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-bixverse-0.1.2-10k-20261225T233614/results/metrics.parquet
+btraven00/bixverse 0.1.2 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-bixverse-0.1.2-10k-20261225T233614)
+OUTCOME {"outcome": "ok", "reason": "btraven00/bixverse 0.1.2 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-bixverse-0.1.2-10k-20261225T233614)", "result": "btraven00/bixverse/0.1.2/7968e20e/89c3856b/10k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-bixverse-0.1.2-10k-20261225T233614", "log": "<repo>/runs/btraven00-bixverse-0.1.2-10k-20261225T233614/runner.log"}
