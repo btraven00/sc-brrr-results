@@ -1,0 +1,43 @@
+hao2021_50k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_50k_1cba8205 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_50k_1cba8205_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_50k_1cba8205_pipeline_brisc_fb8b54d2 (8 cores, 6144 MB, 5 min) ... ok
+data_hao2021_50k_1cba8205_pipeline_brisc_5e099b03 (8 cores, 6144 MB, 5 min) ... ok
+metrics_n_clusters_hao2021_50k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_50k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_50k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_50k_1cba8205                    ok                  3.2s      820 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                169.7s     2431 / 6144   MB   1014MB     +1.0 MB    1.1GB
+pipeline_brisc_fb8b54d2                      ok                 23.3s     1643 / 6144   MB    778MB     +0.2 MB    994MB
+pipeline_brisc_5e099b03                      ok                 20.3s     1561 / 6144   MB    778MB     -0.1 MB    994MB
+metrics_n_clusters_hao2021_50k_default       ok                  4.2s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_50k_default         ok                 17.8s      334 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_50k_default              ok                  6.3s      230 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_50k_1cba8205_pipeline_reference_747f098f: memory grows 1.0 ± 0.7 MB per replicate; cap (6144 MB) in ~5370 more
+WARNING data_hao2021_50k_1cba8205_pipeline_brisc_fb8b54d2: memory grows 0.2 ± 0.1 MB per replicate; cap (6144 MB) in ~37490 more
+7/7 jobs ok -> <repo>/runs/btraven00-brisc-0.1.0-50k-20261225T183810/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ brisc     ┆ 13  ┆ 0.757174 │
+│ cluster_count_error    ┆ brisc     ┆ 13  ┆ 7.0      │
+│ contract_ok            ┆ brisc     ┆ 39  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 5.7      │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ brisc     ┆ 2   ┆ 6.195    │
+│ walltime_s             ┆ brisc     ┆ 11  ┆ 2.217    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 4.009    │
+│ warmup_step_walltime_s ┆ brisc     ┆ 6   ┆ 0.519    │
+│ warmup_walltime_s      ┆ brisc     ┆ 2   ┆ 2.184    │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-brisc-0.1.0-50k-20261225T183810/results/metrics.parquet
+btraven00/brisc 0.1.0 (9cb50ec) plan 7968e20e host 89c3856b 50k: ok (run btraven00-brisc-0.1.0-50k-20261225T183810)
+OUTCOME {"outcome": "ok", "reason": "btraven00/brisc 0.1.0 (9cb50ec) plan 7968e20e host 89c3856b 50k: ok (run btraven00-brisc-0.1.0-50k-20261225T183810)", "result": "btraven00/brisc/0.1.0/7968e20e/89c3856b/50k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-brisc-0.1.0-50k-20261225T183810", "log": "<repo>/runs/btraven00-brisc-0.1.0-50k-20261225T183810/runner.log"}
