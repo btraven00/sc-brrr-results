@@ -1,0 +1,4 @@
+{"ts":"2026-12-25T22:10:57.592Z","event":"stage:pca","phase":"start","pid":65,"host":"f080dc57eab7"}
+{"ts":"2026-12-25T22:11:00.364Z","event":"stage:pca","phase":"end","pid":65,"host":"f080dc57eab7"}
+{"ts":"2026-12-25T22:11:00.364Z","event":"warmup","phase":"end","pid":65,"host":"f080dc57eab7"}
+{"ts":"2026-12-25T22:11:00.364Z","event":"exit","phase":"end","pid":65,"host":"f080dc57eab7","attrs":{"replicate":null,"done":0,"reason":"error","error":"RuntimeError: pca.R failed"}}
