@@ -1,0 +1,1 @@
+{"cluster_flavor": "leiden", "module": "https://github.com/Hephaestus-Hammer/seurat@d60cbdd3c9f6b7e04c904e548f1f6b7a2d076a22", "n_components": 50, "n_neighbors": 15, "pca_solver": "approximate", "random_seed": 1, "replicates": 5, "resolution": 1.0, "seed_stride": 1, "split": 1, "stages": "pca=pca.R,knn=knn.R,cluster=cluster.R", "warmup_cells": 10000000}
