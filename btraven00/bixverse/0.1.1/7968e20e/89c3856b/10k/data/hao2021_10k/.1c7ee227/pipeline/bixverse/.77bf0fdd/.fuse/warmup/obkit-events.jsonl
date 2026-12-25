@@ -1,0 +1,4 @@
+{"ts":"2026-12-25T22:09:52.406Z","event":"stage:pca","phase":"start","pid":65,"host":"01978006328f"}
+{"ts":"2026-12-25T22:09:53.861Z","event":"stage:pca","phase":"end","pid":65,"host":"01978006328f"}
+{"ts":"2026-12-25T22:09:53.861Z","event":"warmup","phase":"end","pid":65,"host":"01978006328f"}
+{"ts":"2026-12-25T22:09:53.862Z","event":"exit","phase":"end","pid":65,"host":"01978006328f","attrs":{"replicate":null,"done":0,"reason":"error","error":"RuntimeError: run /fuse-src/bixverse-f3d419e185768aaeb425b4509a9bca95bf59b371/pca.R: package or namespace load failed for \u2018bixverse\u2019 in dyn.load(file, DLLpath = DLLpath, ...):  unable to load shared object '/conda/338b6f21efc0c1c7da990d7e5aa613a3_/lib/R/library/bixverse/libs/bixverse.so':   /lib/x86_64-linux-gnu/libc.so.6: version `GLIBC_2.39' not found (required by /conda/338b6f21efc0c1c7da990d7e5aa613a3_/lib/R/library/bixverse/libs/bixverse.so)"}}
