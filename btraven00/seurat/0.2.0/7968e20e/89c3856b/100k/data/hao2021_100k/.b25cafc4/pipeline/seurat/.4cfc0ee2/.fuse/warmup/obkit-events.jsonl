@@ -1,0 +1,7 @@
+{"ts":"2026-12-26T11:50:50.638Z","event":"stage:pca","phase":"start","pid":65,"host":"7a969548ca81"}
+{"ts":"2026-12-26T11:50:56.431Z","event":"load","phase":"start","pid":79,"host":"7a969548ca81"}
+{"ts":"2026-12-26T11:51:06.022Z","event":"load","phase":"end","pid":79,"host":"7a969548ca81","attrs":{"n_genes":2000,"n_cells":100000,"nnz":48819691}}
+{"ts":"2026-12-26T11:51:06.024Z","event":"densify","phase":"start","pid":79,"host":"7a969548ca81"}
+{"ts":"2026-12-26T11:51:09.288Z","event":"stage:pca","phase":"end","pid":65,"host":"7a969548ca81"}
+{"ts":"2026-12-26T11:51:09.289Z","event":"warmup","phase":"end","pid":65,"host":"7a969548ca81"}
+{"ts":"2026-12-26T11:51:09.289Z","event":"exit","phase":"end","pid":65,"host":"7a969548ca81","attrs":{"replicate":null,"done":0,"reason":"error","error":"RuntimeError: the R process died (exit -9) in run /fuse-src/seurat-d72242dd465b55d4ee90f1c23526705a1f759a5f/pca.R"}}
