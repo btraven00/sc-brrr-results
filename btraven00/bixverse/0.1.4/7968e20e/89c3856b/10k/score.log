@@ -1,0 +1,43 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f ... stored in the results (f2f6c8d8603889dc, run btraven00-bixverse-0.1.2-10k-20261225T233614): not run again
+data_hao2021_10k_1c7ee227_pipeline_bixverse_77bf0fdd (8 cores, 6144 MB, 3 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_bixverse_d2d7b313 (8 cores, 6144 MB, 3 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.1s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 40.0s      924 / 6144   MB    601MB     +0.4 MB    1.1GB
+pipeline_bixverse_77bf0fdd                   ok                 21.1s     1300 / 6144   MB   1092MB     +0.7 MB    2.1GB
+pipeline_bixverse_d2d7b313                   ok                 19.1s     1263 / 6144   MB   1044MB     +6.4 MB    2.1GB
+metrics_n_clusters_hao2021_10k_default       ok                  3.1s      217 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.9s      289 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.4s      217 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_10k_1c7ee227_pipeline_bixverse_77bf0fdd: memory grows 0.7 ± 0.6 MB per replicate; cap (6144 MB) in ~8138 more
+WARNING data_hao2021_10k_1c7ee227_pipeline_bixverse_d2d7b313: memory grows 6.4 ± 4.2 MB per replicate; cap (6144 MB) in ~851 more
+7/7 jobs ok -> <repo>/runs/btraven00-bixverse-0.1.4-10k-20261226T171554/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ bixverse  ┆ 13  ┆ 0.895023 │
+│ cluster_count_error    ┆ bixverse  ┆ 13  ┆ 2.0      │
+│ contract_ok            ┆ bixverse  ┆ 39  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 2.8      │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ bixverse  ┆ 2   ┆ 8.03     │
+│ walltime_s             ┆ bixverse  ┆ 11  ┆ 1.551    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.4005   │
+│ warmup_step_walltime_s ┆ bixverse  ┆ 6   ┆ 0.36     │
+│ warmup_walltime_s      ┆ bixverse  ┆ 2   ┆ 4.362    │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-bixverse-0.1.4-10k-20261226T171554/results/metrics.parquet
+btraven00/bixverse 0.1.4 (0e5771a) plan 7968e20e host 89c3856b 10k: ok (run btraven00-bixverse-0.1.4-10k-20261226T171554)
+OUTCOME {"outcome": "ok", "reason": "btraven00/bixverse 0.1.4 (0e5771a) plan 7968e20e host 89c3856b 10k: ok (run btraven00-bixverse-0.1.4-10k-20261226T171554)", "result": "btraven00/bixverse/0.1.4/7968e20e/89c3856b/10k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-bixverse-0.1.4-10k-20261226T171554", "log": "<repo>/runs/btraven00-bixverse-0.1.4-10k-20261226T171554/runner.log"}
