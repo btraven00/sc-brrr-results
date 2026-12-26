@@ -1,0 +1,389 @@
+id: sc_brrr
+name: sc-brrr
+description: Computational trade-offs of GPU-accelerated single-cell pipelines (omni-scrna
+  slice)
+benchmarker: btraven <ben.uzh@proton.me>
+version: 0.0.1
+api_version: 0.7.0
+software_backend: conda
+software_environments:
+  huggingface:
+    conda: envs/omni-huggingface.yml
+  scanpy:
+    conda: envs/scanpy.linux-64.lock.yml
+  quarto:
+    conda: envs/quarto.yml
+  rapids:
+    conda: envs/rapids.linux-64.lock.yml
+stages:
+- id: data
+  provides:
+  - size
+  outputs:
+  - id: data_h5ad
+    path: '{name}.h5ad'
+  modules:
+  - id: hao2021_10k
+    provides:
+      size: 10k
+    software_environment: huggingface
+    repository: &id001
+      url: https://github.com/omnibenchmark/omni-huggingface
+      commit: dd042df5956fff3a022dde98a0fffa3e5517c503
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_10k.h5ad
+      sha256: b23a2137bf6bea928dfc8e6e25c3c9dd05ed849c78ad1ed7d2c717bc3ade9ed8
+  - id: hao2021_50k
+    provides:
+      size: 50k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_50k.h5ad
+      sha256: 63860300ecca78e781113cc97e6e3f33f27ae56424759354b86cb43d0c6c76a2
+  - id: hao2021_100k
+    provides:
+      size: 100k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_100k.h5ad
+      sha256: cbaf7e100968657b08384beccbd6a5e7d5b6327181a85c09c32fc817334ed754
+  - id: hao2021_10k_s1
+    provides:
+      size: 10k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_10k_s1.h5ad
+      sha256: bdc6e4c9fb9cfb8bbd3598364e9650b6ef7e63806f273bfc66246d6a34b2945b
+  - id: hao2021_10k_s2
+    provides:
+      size: 10k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_10k_s2.h5ad
+      sha256: abdbe7b971601d2687b365b5ced1a22cc98605b223ace4d27efd78b414fc9268
+  - id: hao2021_15k_s0
+    provides:
+      size: 15k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_15k_s0.h5ad
+      sha256: 5e74ed4ed8bada691c20f5f58280afaff0d729b5e484b043e990c5dcbb2f8afe
+  - id: hao2021_15k_s1
+    provides:
+      size: 15k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_15k_s1.h5ad
+      sha256: 2315074416c0023a54afed926db0f6dff06b7d0e3e9aa7be734b38a04ab416ab
+  - id: hao2021_15k_s2
+    provides:
+      size: 15k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_15k_s2.h5ad
+      sha256: e78a9df4fba56bf996e6e5655caaa1498a58d46e9e225360170f6ea1921784ff
+  - id: hao2021_20k_s0
+    provides:
+      size: 20k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_20k_s0.h5ad
+      sha256: fd67a37d5552bc23a1bdc35b4c25e118995d4dded58be6ed371cd56a7500daf3
+  - id: hao2021_20k_s1
+    provides:
+      size: 20k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_20k_s1.h5ad
+      sha256: 94537ff92f7b0d6841fd24433cfc5d8f1a784e8d938239fb37db7d31155987a2
+  - id: hao2021_20k_s2
+    provides:
+      size: 20k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_20k_s2.h5ad
+      sha256: 144fc58bb1c6c61a006315c08e1c8d760a9e117648b21d6a7b9cd207d5b3d4a0
+  - id: hao2021_30k_s0
+    provides:
+      size: 30k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_30k_s0.h5ad
+      sha256: b4f842d37ab98bcc67790e04131ec9c722546fd8c87301722b31ea40bee3ed8a
+  - id: hao2021_30k_s1
+    provides:
+      size: 30k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_30k_s1.h5ad
+      sha256: 81307b059439177e205c5fa77d8633991c127d0760a70eb7aa917d1249504c22
+  - id: hao2021_30k_s2
+    provides:
+      size: 30k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_30k_s2.h5ad
+      sha256: 2b1ecf0c1479cd39767fa36afee9ec02193c8bc09a268f05f7d3e2965a29e172
+  - id: hao2021_50k_s1
+    provides:
+      size: 50k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_50k_s1.h5ad
+      sha256: 81c78e25017eb26594b1fda3d2462ee3629acddea9954faf5592fd04100d344c
+  - id: hao2021_50k_s2
+    provides:
+      size: 50k
+    software_environment: huggingface
+    repository: *id001
+    parameters:
+    - repo: btraven/sc-brrr-hao2021
+      repo_type: dataset
+      revision: 786bc6aa71139c7a24edbe01b0c3cf5b4be67202
+      files: hao2021_50k_s2.h5ad
+      sha256: 9bb534357e2305c6e0fe41f1eb76150564d32114f649b7d9f0f6fc42dc8168c2
+- id: pipeline
+  inputs:
+  - data_h5ad
+  outputs:
+  - id: embedding_tsv
+    path: '{name}_embedding.tsv'
+  - id: neighbors_h5
+    path: '{name}_neighbors.h5'
+  - id: clusters_tsv
+    path: '{name}_clusters.tsv'
+  resources:
+    cores: 8
+    mem_mb: 6144
+    runtime: 5
+  modules:
+  - id: reference
+    name: 'Reference: scanpy PCA (arpack) -> exact kNN (sklearn brute force) -> Leiden
+      (igraph, converged)'
+    software_environment: scanpy
+    resources:
+      cores: 8
+      mem_mb: 6144
+      runtime: 20
+    repository:
+      url: /bench
+      commit: 11a3cd3
+      entrypoint: reference
+    parameters:
+    - random_seed: 100
+      n_components: 50
+      n_neighbors: 15
+      resolution: 1.0
+      replicate: 0
+      replicates: 20
+      seed_stride: 1
+  - id: scanpy
+    name: 'CPU baseline: omni-scrna/scanpy, PCA (arpack) -> kNN (pynndescent) -> Leiden
+      (igraph), fused'
+    software_environment: scanpy
+    resources:
+      cores: 8
+      mem_mb: 6144
+      runtime: 20
+    repository: &id002
+      url: /bench
+      commit: 11a3cd3
+      entrypoint: fuse
+    parameters:
+    - module: https://github.com/omni-scrna/scanpy@9f2b818448a47a48dd7855d8fb4b77bc830ee9d4
+      stages: pca=pca.py,knn=knn.py,cluster=cluster.py
+      warmup_cells: 10000000
+      pca_solver: arpack
+      pca_n_components: 50
+      pca_dtype: float64
+      pca_dense: 'False'
+      pca_blas_threads: 0
+      knn_n_neighbors: 15
+      knn_flavor: umap
+      cluster_resolution: 1.0
+      cluster_flavor: igraph
+      cluster_partition_type: RBConfiguration
+      random_seed: 0
+      replicates: 6
+      seed_stride: 0
+    - module: https://github.com/omni-scrna/scanpy@9f2b818448a47a48dd7855d8fb4b77bc830ee9d4
+      stages: pca=pca.py,knn=knn.py,cluster=cluster.py
+      warmup_cells: 10000000
+      pca_solver: arpack
+      pca_n_components: 50
+      pca_dtype: float64
+      pca_dense: 'False'
+      pca_blas_threads: 0
+      knn_n_neighbors: 15
+      knn_flavor: umap
+      cluster_resolution: 1.0
+      cluster_flavor: igraph
+      cluster_partition_type: RBConfiguration
+      random_seed: 1
+      replicates: 5
+      seed_stride: 1
+  - id: rsc
+    name: 'GPU baseline: omni-scrna/rapids-singlecell, PCA (covariance eigh) -> kNN
+      (cuVS brute) -> Leiden (cuGraph, one pass), fused'
+    software_environment: rapids
+    requires_capabilities:
+    - cuda
+    resources:
+      cores: 8
+      mem_mb: 6144
+      runtime: 20
+    repository: *id002
+    parameters:
+    - module: https://github.com/omni-scrna/rapids-singlecell@ee6c825c30158968dc255b34f9723e6ac081823f
+      stages: pca=pca.py,knn=knn.py,cluster=cluster_graph.py
+      warmup_cells: 10000000
+      pca_solver: covariance-eigh
+      pca_n_components: 50
+      pca_dtype: float64
+      knn_n_neighbors: 15
+      knn_flavor: rapids
+      cluster_flavor: leiden
+      unseeded: pca
+      cluster_resolution: 1.0
+      random_seed: 0
+      replicates: 6
+      seed_stride: 0
+    - module: https://github.com/omni-scrna/rapids-singlecell@ee6c825c30158968dc255b34f9723e6ac081823f
+      stages: pca=pca.py,knn=knn.py,cluster=cluster_graph.py
+      warmup_cells: 10000000
+      pca_solver: covariance-eigh
+      pca_n_components: 50
+      pca_dtype: float64
+      knn_n_neighbors: 15
+      knn_flavor: rapids
+      cluster_flavor: leiden
+      unseeded: pca
+      cluster_resolution: 1.0
+      random_seed: 1
+      replicates: 5
+      seed_stride: 1
+- id: metrics
+  gather:
+  - from: clusters_tsv
+    group_by: data
+  outputs:
+  - id: metrics_jsonl
+    path: '{name}_metrics.jsonl'
+  modules:
+  - id: n_clusters
+    name: Cluster count per run (no reference needed)
+    software_environment: scanpy
+    repository:
+      url: /bench
+      commit: 5203cce
+      entrypoint: n-clusters
+  - id: contract
+    name: Every output of every replicate against specs/types.yaml
+    software_environment: scanpy
+    repository:
+      url: /bench
+      commit: 5203cce
+      entrypoint: contract
+  - id: ari
+    name: 'Cluster agreement: ARI and cluster count error against the reference, replicate-pair
+      ARI'
+    software_environment: scanpy
+    repository:
+      url: /bench
+      commit: 8e0918d
+      entrypoint: ari
+  - id: primary
+    name: 'Primary metrics: PCA per-vector error, Recall@k, iLISI + cLISI, NVI against
+      the reference'
+    software_environment: scanpy
+    repository:
+      url: /bench
+      commit: 8e0918d
+      entrypoint: scbrr
+    parameters:
+    - tier: primary
+  - id: secondary
+    name: 'Secondary metrics: subspace, neighbourhood and graph agreement, batch,
+      ARI and bARI against the labels and the reference'
+    software_environment: scanpy
+    repository:
+      url: /bench
+      commit: 8e0918d
+      entrypoint: scbrr
+    parameters:
+    - tier: secondary
+- id: report
+  prefix: report
+  gather:
+  - from: metrics_jsonl
+  outputs:
+  - id: report_html
+    path: report.html
+  modules:
+  - id: quarto
+    name: Metrics report (Quarto)
+    software_environment: quarto
+    repository:
+      url: https://github.com/omnibenchmark/omni-quarto-report
+      commit: 56c44f7
+    parameters:
+    - template: report/report.Rmd
