@@ -1,0 +1,46 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f (8 cores, 16384 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_brisc_fb8b54d2 (8 cores, 16384 MB, 12 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_brisc_5e099b03 (8 cores, 16384 MB, 12 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.3s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                436.5s     4281 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_brisc_fb8b54d2                      ok                 43.9s     2900 / 16384  MB   1256MB     +0.0 MB    994MB
+pipeline_brisc_5e099b03                      ok                 38.3s     2743 / 16384  MB   1255MB     +0.2 MB    994MB
+metrics_n_clusters_hao2021_100k_default      ok                  6.4s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 31.2s      404 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 11.0s      269 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                 95.6s     1535 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                744.7s     2573 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_brisc_5e099b03: memory grows 0.2 ± 0.1 MB per replicate; cap (16384 MB) in ~93959 more
+9/9 jobs ok -> <repo>/runs/btraven00-brisc-0.1.1-100k-20261226T182349/results
+shape: (78, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ brisc     ┆ 11  ┆ 0.217104 │
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.250887 │
+│ ari_l2                 ┆ brisc     ┆ 11  ┆ 0.312239 │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.355448 │
+│ ari_ref                ┆ brisc     ┆ 13  ┆ 0.747192 │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ brisc     ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ brisc     ┆ 11  ┆ 4.575    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.7325  │
+│ warmup_step_walltime_s ┆ brisc     ┆ 6   ┆ 1.1615   │
+│ warmup_walltime_s      ┆ brisc     ┆ 2   ┆ 4.635    │
+└────────────────────────┴───────────┴─────┴──────────┘
+749 records -> <repo>/runs/btraven00-brisc-0.1.1-100k-20261226T182349/results/metrics.parquet
+btraven00/brisc 0.1.1 (9cb50ec) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-brisc-0.1.1-100k-20261226T182349)
+OUTCOME {"outcome": "ok", "reason": "btraven00/brisc 0.1.1 (9cb50ec) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-brisc-0.1.1-100k-20261226T182349)", "result": "btraven00/brisc/0.1.1/48e5c3f5/89c3856b/100k", "plan": "48e5c3f5", "host": "89c3856b", "run": "btraven00-brisc-0.1.1-100k-20261226T182349", "log": "<repo>/runs/btraven00-brisc-0.1.1-100k-20261226T182349/runner.log"}

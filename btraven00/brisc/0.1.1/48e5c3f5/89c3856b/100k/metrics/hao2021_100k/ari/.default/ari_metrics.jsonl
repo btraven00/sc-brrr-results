@@ -1,0 +1,29 @@
+{"metric": "rerun_ari_seeds", "value": 0.924721049939942, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": null, "attrs": {"n_pairs": 190, "min": 0.8282473745861131, "max": 0.9775086437716821}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": null, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": null, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 0, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 0, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 1, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 1, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 2, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 2, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 3, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 3, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 4, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 4, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7471918591926533, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 5, "attrs": {"n_ref_seeds": 20, "min": 0.6829867610989131, "max": 0.7711141519491771}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": 5, "attrs": {"n_clusters_ref": 30}}
+{"metric": "rerun_ari_same_seed", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.fb8b54d2", "rep": null, "attrs": {"n_pairs": 15, "min": 1.0, "max": 1.0}}
+{"metric": "ari_ref", "value": 0.7224565464095807, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": null, "attrs": {"n_ref_seeds": 20, "min": 0.6830409203080064, "max": 0.7422715640961514}}
+{"metric": "cluster_count_error", "value": 17, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": null, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7224565464095807, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 0, "attrs": {"n_ref_seeds": 20, "min": 0.6830409203080064, "max": 0.7422715640961514}}
+{"metric": "cluster_count_error", "value": 17, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 0, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7588403229945131, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 1, "attrs": {"n_ref_seeds": 20, "min": 0.7297776336134059, "max": 0.7906335118792411}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 1, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7519732982497472, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 2, "attrs": {"n_ref_seeds": 20, "min": 0.7174447977556891, "max": 0.768287805395754}}
+{"metric": "cluster_count_error", "value": 15, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 2, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7638538336241102, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 3, "attrs": {"n_ref_seeds": 20, "min": 0.7182693455989198, "max": 0.7879773856143226}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 3, "attrs": {"n_clusters_ref": 30}}
+{"metric": "ari_ref", "value": 0.7366260442903758, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 4, "attrs": {"n_ref_seeds": 20, "min": 0.7009382241456119, "max": 0.7622725958214428}}
+{"metric": "cluster_count_error", "value": 16, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": 4, "attrs": {"n_clusters_ref": 30}}
+{"metric": "rerun_ari_seeds", "value": 0.8764887367013874, "subject": "data/hao2021_100k/.b25cafc4/pipeline/brisc/.5e099b03", "rep": null, "attrs": {"n_pairs": 10, "min": 0.840980304644523, "max": 0.9163112776519293}}
