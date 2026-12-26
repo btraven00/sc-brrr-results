@@ -1,0 +1,26 @@
+{
+  "run_id": "bfabc0a2-0b24-4b07-94cf-417c3b75e45b",
+  "ob_version": "0.7.0.post6+g4e3e526f3",
+  "timestamp": "2026-12-26T00:49:05.127882+00:00",
+  "hostname": "181281233c1c",
+  "platform": "linux",
+  "os": "Linux 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026",
+  "kernel": "7.0.0-43-generic",
+  "cpu_count": 128,
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "memory_total_mb": 511382,
+  "python_version": "3.13.18",
+  "python_executable": "/opt/conda/envs/ob/bin/python3.13",
+  "gpu_devices": null,
+  "snakemake_cmd": [
+    "/opt/conda/envs/ob/bin/snakemake",
+    "--snakefile",
+    "Snakefile",
+    "--cores",
+    "8",
+    "--use-conda",
+    "--conda-create-envs-only",
+    "--conda-prefix",
+    "/conda"
+  ]
+}
