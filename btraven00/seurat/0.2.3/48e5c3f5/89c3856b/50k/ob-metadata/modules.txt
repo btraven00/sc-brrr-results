@@ -1,0 +1,54 @@
+# Modules used in this benchmark
+# Generated: 2026-12-26 18:30:09.875229
+#
+# Format: stage/module - repository@commit
+#
+
+data/hao2021_50k:
+  Repository: https://github.com/omnibenchmark/omni-huggingface
+  Commit: dd042df5956fff3a022dde98a0fffa3e5517c503
+  Module dir: .modules/omni-huggingface/dd042df
+  Entrypoint: run.py
+
+pipeline/reference:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: baselines/reference.sh
+
+pipeline/seurat:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: brrr/fuse.sh
+
+metrics/n_clusters:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: metrics/clusters.py
+
+metrics/contract:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: metrics/contract.py
+
+metrics/ari:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: metrics/ari.py
+
+metrics/primary:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: metrics/scbrr.py
+
+metrics/secondary:
+  Repository: /bench
+  Commit: 2ac85bfa476de43e74fea4e335705b036cf38701
+  Module dir: .modules/bench/2ac85bf
+  Entrypoint: metrics/scbrr.py
+
