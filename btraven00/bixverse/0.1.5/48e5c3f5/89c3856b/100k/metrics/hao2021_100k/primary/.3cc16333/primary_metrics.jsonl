@@ -1,0 +1,53 @@
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 0, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 1, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 2, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 3, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 4, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 5, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 6, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 7, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 8, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 9, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 10, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 11, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 12, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 13, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 14, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 15, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 16, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 17, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 18, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/reference/.747f098f", "rep": 19, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 0, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 0, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 0, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 1, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 1, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 1, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 2, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 2, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 2, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 3, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 3, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 3, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 4, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 4, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 4, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.22524330803900436, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 5, "attrs": {"orthonormality": 8.881784197001252e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 5, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1960519926909818, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.77bf0fdd", "rep": 5, "attrs": {"n_ref_seeds": 20, "split": 0.09732193047435803, "merge": 0.09873006221662382, "min": 0.17983821345939366, "max": 0.22247999199091278}}
+{"metric": "pca_error", "value": 0.20867609582126587, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 0, "attrs": {"orthonormality": 1.3766765505351941e-14}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 0, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1882877159677882, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 0, "attrs": {"n_ref_seeds": 20, "split": 0.09151677710202681, "merge": 0.09677093886576141, "min": 0.1721711284064208, "max": 0.20899055267645533}}
+{"metric": "pca_error", "value": 0.2003884028128714, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 1, "attrs": {"orthonormality": 9.992007221626409e-15}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 1, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.18598393402984476, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 1, "attrs": {"n_ref_seeds": 20, "split": 0.09157493002770205, "merge": 0.09440900400214267, "min": 0.16284087391453644, "max": 0.2111576151684743}}
+{"metric": "pca_error", "value": 0.21553556611471927, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 2, "attrs": {"orthonormality": 1.021405182655144e-14}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 2, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.19398728728206444, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 2, "attrs": {"n_ref_seeds": 20, "split": 0.10003433299183143, "merge": 0.09395295429023301, "min": 0.1758348538243271, "max": 0.2360911269869827}}
+{"metric": "pca_error", "value": 0.1989997515484095, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 3, "attrs": {"orthonormality": 1.3322676295501878e-14}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 3, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.1922347038009284, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 3, "attrs": {"n_ref_seeds": 20, "split": 0.10008224095256343, "merge": 0.09215246284836498, "min": 0.17669876555617559, "max": 0.218606923991094}}
+{"metric": "pca_error", "value": 0.2081523792843397, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 4, "attrs": {"orthonormality": 1.0658141036401503e-14}}
+{"metric": "recall_at_15", "value": 1.0, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 4, "attrs": {"k": 14, "queries": 1000}}
+{"metric": "nvi_ref", "value": 0.18990419669131636, "subject": "data/hao2021_100k/.b25cafc4/pipeline/bixverse/.d2d7b313", "rep": 4, "attrs": {"n_ref_seeds": 20, "split": 0.09721204599744918, "merge": 0.09269215069386719, "min": 0.1748379362637837, "max": 0.21546363146262865}}
