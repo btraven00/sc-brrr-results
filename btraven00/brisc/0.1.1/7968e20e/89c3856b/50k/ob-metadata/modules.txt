@@ -1,0 +1,42 @@
+# Modules used in this benchmark
+# Generated: 2026-12-26 14:09:53.896132
+#
+# Format: stage/module - repository@commit
+#
+
+data/hao2021_50k:
+  Repository: https://github.com/omnibenchmark/omni-huggingface
+  Commit: dd042df5956fff3a022dde98a0fffa3e5517c503
+  Module dir: .modules/omni-huggingface/dd042df
+  Entrypoint: run.py
+
+pipeline/reference:
+  Repository: /bench
+  Commit: bf2ab0928819874bf307b2627af138e31dd54b97
+  Module dir: .modules/bench/bf2ab09
+  Entrypoint: baselines/reference.sh
+
+pipeline/brisc:
+  Repository: /bench
+  Commit: bf2ab0928819874bf307b2627af138e31dd54b97
+  Module dir: .modules/bench/bf2ab09
+  Entrypoint: brrr/fuse.sh
+
+metrics/n_clusters:
+  Repository: /bench
+  Commit: bf2ab0928819874bf307b2627af138e31dd54b97
+  Module dir: .modules/bench/bf2ab09
+  Entrypoint: metrics/clusters.py
+
+metrics/contract:
+  Repository: /bench
+  Commit: bf2ab0928819874bf307b2627af138e31dd54b97
+  Module dir: .modules/bench/bf2ab09
+  Entrypoint: metrics/contract.py
+
+metrics/ari:
+  Repository: /bench
+  Commit: bf2ab0928819874bf307b2627af138e31dd54b97
+  Module dir: .modules/bench/bf2ab09
+  Entrypoint: metrics/ari.py
+
