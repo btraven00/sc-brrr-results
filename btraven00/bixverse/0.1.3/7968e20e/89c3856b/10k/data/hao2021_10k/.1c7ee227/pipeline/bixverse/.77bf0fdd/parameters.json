@@ -1,0 +1,1 @@
+{"module": "https://github.com/omni-scrna/bixverse@f3d419e185768aaeb425b4509a9bca95bf59b371", "n_components": 50, "n_neighbors": 15, "pca_scale": "False", "random_seed": 0, "replicates": 6, "resolution": 1.0, "seed_stride": 0, "stages": "pca=pca.R,knn=knn.R,cluster=cluster.R", "warmup_cells": 10000000}
