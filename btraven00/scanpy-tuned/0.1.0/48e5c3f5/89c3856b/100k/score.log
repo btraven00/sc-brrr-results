@@ -1,0 +1,46 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (31605582186e5509, run btraven00-brisc-0.1.1-100k-20261226T182349): not run again
+data_hao2021_100k_b25cafc4_pipeline_scanpy_tuned_b2e1a3be (8 cores, 16384 MB, 12 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_scanpy_tuned_6e1b890a (8 cores, 16384 MB, 12 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.3s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                436.5s     4281 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_scanpy_tuned_b2e1a3be               ok                 94.7s     4973 / 16384  MB   3598MB    +15.5 MB    1.1GB
+pipeline_scanpy_tuned_6e1b890a               ok                 84.4s     4930 / 16384  MB   3522MB     +9.5 MB    1.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.3s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 31.3s      393 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 11.0s      268 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                 91.7s     1606 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                139.3s     2495 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_scanpy_tuned_b2e1a3be: memory grows 15.5 ± 10.6 MB per replicate; cap (16384 MB) in ~966 more
+9/9 jobs ok -> <repo>/runs/btraven00-scanpy-tuned-0.1.0-100k-20261226T185514/results
+shape: (78, 4)
+┌────────────────────────┬──────────────┬─────┬──────────┐
+│ metric                 ┆ method       ┆ n   ┆ median   │
+│ ---                    ┆ ---          ┆ --- ┆ ---      │
+│ str                    ┆ str          ┆ u32 ┆ f64      │
+╞════════════════════════╪══════════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference    ┆ 20  ┆ 0.250887 │
+│ ari_l1                 ┆ scanpy-tuned ┆ 11  ┆ 0.254154 │
+│ ari_l2                 ┆ reference    ┆ 20  ┆ 0.355448 │
+│ ari_l2                 ┆ scanpy-tuned ┆ 11  ┆ 0.354506 │
+│ ari_ref                ┆ scanpy-tuned ┆ 13  ┆ 0.922087 │
+│ …                      ┆ …            ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ scanpy-tuned ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ reference    ┆ 20  ┆ 13.7325  │
+│ walltime_s             ┆ scanpy-tuned ┆ 11  ┆ 8.757    │
+│ warmup_step_walltime_s ┆ scanpy-tuned ┆ 6   ┆ 3.5975   │
+│ warmup_walltime_s      ┆ scanpy-tuned ┆ 2   ┆ 34.1725  │
+└────────────────────────┴──────────────┴─────┴──────────┘
+749 records -> <repo>/runs/btraven00-scanpy-tuned-0.1.0-100k-20261226T185514/results/metrics.parquet
+btraven00/scanpy-tuned 0.1.0 (0e5771a) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-scanpy-tuned-0.1.0-100k-20261226T185514)
+OUTCOME {"outcome": "ok", "reason": "btraven00/scanpy-tuned 0.1.0 (0e5771a) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-scanpy-tuned-0.1.0-100k-20261226T185514)", "result": "btraven00/scanpy-tuned/0.1.0/48e5c3f5/89c3856b/100k", "plan": "48e5c3f5", "host": "89c3856b", "run": "btraven00-scanpy-tuned-0.1.0-100k-20261226T185514", "log": "<repo>/runs/btraven00-scanpy-tuned-0.1.0-100k-20261226T185514/runner.log"}
