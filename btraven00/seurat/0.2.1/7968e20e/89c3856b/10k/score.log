@@ -1,0 +1,41 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f ... stored in the results (f2f6c8d8603889dc, run btraven00-bixverse-0.1.2-10k-20261225T233614): not run again
+data_hao2021_10k_1c7ee227_pipeline_seurat_223d28ba (8 cores, 6144 MB, 3 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_seurat_4cfc0ee2 (8 cores, 6144 MB, 3 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.3s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 40.0s      924 / 6144   MB    601MB     +0.4 MB    1.1GB
+pipeline_seurat_223d28ba                     ok                 56.5s     2229 / 6144   MB   1948MB    +34.2 MB    2.1GB
+pipeline_seurat_4cfc0ee2                     ok                 47.5s     2133 / 6144   MB   1932MB    +20.4 MB    2.1GB
+metrics_n_clusters_hao2021_10k_default       ok                  3.1s      217 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.7s      278 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.3s      217 / 6144   MB      0MB           -    1.1GB
+7/7 jobs ok -> <repo>/runs/btraven00-seurat-0.2.1-10k-20261226T151346/results
+shape: (40, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ seurat    ┆ 13  ┆ 0.831645 │
+│ cluster_count_error    ┆ seurat    ┆ 13  ┆ 1.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ contract_ok            ┆ seurat    ┆ 39  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 2.7      │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ time_to_result_s       ┆ seurat    ┆ 2   ┆ 19.27    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.4005   │
+│ walltime_s             ┆ seurat    ┆ 11  ┆ 4.913    │
+│ warmup_step_walltime_s ┆ seurat    ┆ 6   ┆ 1.7265   │
+│ warmup_walltime_s      ┆ seurat    ┆ 2   ┆ 14.7255  │
+└────────────────────────┴───────────┴─────┴──────────┘
+340 records -> <repo>/runs/btraven00-seurat-0.2.1-10k-20261226T151346/results/metrics.parquet
+btraven00/seurat 0.2.1 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-seurat-0.2.1-10k-20261226T151346)
+OUTCOME {"outcome": "ok", "reason": "btraven00/seurat 0.2.1 (9cb50ec) plan 7968e20e host 89c3856b 10k: ok (run btraven00-seurat-0.2.1-10k-20261226T151346)", "result": "btraven00/seurat/0.2.1/7968e20e/89c3856b/10k", "plan": "7968e20e", "host": "89c3856b", "run": "btraven00-seurat-0.2.1-10k-20261226T151346", "log": "<repo>/runs/btraven00-seurat-0.2.1-10k-20261226T151346/runner.log"}
