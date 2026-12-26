@@ -1,0 +1,45 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (31605582186e5509, run btraven00-brisc-0.1.1-100k-20261226T182349): not run again
+data_hao2021_100k_b25cafc4_pipeline_seurat_tuned_535f73f1 (8 cores, 16384 MB, 12 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_seurat_tuned_14141d45 (8 cores, 16384 MB, 12 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.4s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                436.5s     4281 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_seurat_tuned_535f73f1               ok                314.0s     9859 / 16384  MB   8403MB    +14.8 MB    2.1GB
+pipeline_seurat_tuned_14141d45               ok                271.5s     9977 / 16384  MB   8571MB    +32.6 MB    2.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.3s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 36.2s      526 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.8s      268 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                 48.7s     1511 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                124.9s     2302 / 6144   MB      0MB           -    1.1GB
+9/9 jobs ok -> <repo>/runs/btraven00-seurat-tuned-0.2.0-100k-20261226T220930/results
+shape: (78, 4)
+┌────────────────────────┬──────────────┬─────┬──────────┐
+│ metric                 ┆ method       ┆ n   ┆ median   │
+│ ---                    ┆ ---          ┆ --- ┆ ---      │
+│ str                    ┆ str          ┆ u32 ┆ f64      │
+╞════════════════════════╪══════════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference    ┆ 20  ┆ 0.250887 │
+│ ari_l1                 ┆ seurat-tuned ┆ 11  ┆ 0.239926 │
+│ ari_l2                 ┆ reference    ┆ 20  ┆ 0.355448 │
+│ ari_l2                 ┆ seurat-tuned ┆ 11  ┆ 0.3419   │
+│ ari_ref                ┆ seurat-tuned ┆ 13  ┆ 0.822573 │
+│ …                      ┆ …            ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ seurat-tuned ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ reference    ┆ 20  ┆ 13.7325  │
+│ walltime_s             ┆ seurat-tuned ┆ 11  ┆ 30.43    │
+│ warmup_step_walltime_s ┆ seurat-tuned ┆ 6   ┆ 10.2765  │
+│ warmup_walltime_s      ┆ seurat-tuned ┆ 2   ┆ 46.79    │
+└────────────────────────┴──────────────┴─────┴──────────┘
+749 records -> <repo>/runs/btraven00-seurat-tuned-0.2.0-100k-20261226T220930/results/metrics.parquet
+btraven00/seurat-tuned 0.2.0 (10a219d) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-seurat-tuned-0.2.0-100k-20261226T220930)
+OUTCOME {"outcome": "ok", "reason": "btraven00/seurat-tuned 0.2.0 (10a219d) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-seurat-tuned-0.2.0-100k-20261226T220930)", "result": "btraven00/seurat-tuned/0.2.0/48e5c3f5/89c3856b/100k", "plan": "48e5c3f5", "host": "89c3856b", "run": "btraven00-seurat-tuned-0.2.0-100k-20261226T220930", "log": "<repo>/runs/btraven00-seurat-tuned-0.2.0-100k-20261226T220930/runner.log"}
