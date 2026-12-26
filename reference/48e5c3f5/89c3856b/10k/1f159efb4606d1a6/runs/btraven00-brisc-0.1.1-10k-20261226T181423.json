@@ -1,0 +1,50 @@
+{
+ "run": "btraven00-brisc-0.1.1-10k-20261226T181423",
+ "job": {
+  "rule": "data_hao2021_10k_1c7ee227_pipeline_reference_747f098f",
+  "cores": 8,
+  "mem_mb": 6144,
+  "runtime_min": 20,
+  "capabilities": [],
+  "env": ".envs/scanpy.yaml",
+  "exit": 0,
+  "oom_killed": false,
+  "timed_out": false,
+  "sigterm": false,
+  "wall_s": 40.2,
+  "started": 1798305273.827,
+  "cgroup": {
+   "counters": {
+    "cache_miss_rate": 0.18467759144929485,
+    "cache_misses": 1860985847,
+    "cache_refs": 10076944541,
+    "cpus": 128,
+    "cycles": 148649252504,
+    "instructions": 316662828649,
+    "ipc": 2.1302685571222697,
+    "seconds": 39.80757291
+   },
+   "mem_peak_mb": 923.8,
+   "cpu_s": 42.7,
+   "cpu_pressure": 0.001,
+   "throttled_s": 0.3,
+   "nr_throttled": 1,
+   "freq_ghz_mean": 1.56,
+   "freq_ghz_min": 1.52
+  }
+ },
+ "host": {
+  "id": "89c3856b",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "kernel": "7.0.0-43-generic",
+  "cpu_count": 128,
+  "memory_total_mb": 511382,
+  "gpus": [
+   {
+    "name": "NVIDIA L4",
+    "driver": "595.112.07",
+    "memory": "23034 MiB"
+   }
+  ]
+ }
+}
