@@ -1,0 +1,47 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (31605582186e5509, run btraven00-brisc-0.1.1-100k-20261226T182349): not run again
+data_hao2021_100k_b25cafc4_pipeline_seurat_223d28ba (8 cores, 16384 MB, 12 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_seurat_4cfc0ee2 (8 cores, 16384 MB, 12 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.5s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                436.5s     4281 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_seurat_223d28ba                     ok                486.6s     9308 / 16384  MB   7842MB   +166.0 MB    2.1GB
+pipeline_seurat_4cfc0ee2                     ok                423.7s     9146 / 16384  MB   7653MB   +161.1 MB    2.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.1s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 35.9s      475 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.8s      268 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                 48.3s     1634 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                125.0s     2299 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_seurat_223d28ba: memory grows 166.0 ± 103.8 MB per replicate; cap (16384 MB) in ~80 more
+WARNING data_hao2021_100k_b25cafc4_pipeline_seurat_4cfc0ee2: memory grows 161.1 ± 127.6 MB per replicate; cap (16384 MB) in ~83 more
+9/9 jobs ok -> <repo>/runs/btraven00-seurat-0.2.3-100k-20261226T194002/results
+shape: (78, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.250887 │
+│ ari_l1                 ┆ seurat    ┆ 11  ┆ 0.237869 │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.355448 │
+│ ari_l2                 ┆ seurat    ┆ 11  ┆ 0.328263 │
+│ ari_ref                ┆ seurat    ┆ 13  ┆ 0.799617 │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ seurat    ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.7325  │
+│ walltime_s             ┆ seurat    ┆ 11  ┆ 55.721   │
+│ warmup_step_walltime_s ┆ seurat    ┆ 6   ┆ 26.646   │
+│ warmup_walltime_s      ┆ seurat    ┆ 2   ┆ 70.4785  │
+└────────────────────────┴───────────┴─────┴──────────┘
+749 records -> <repo>/runs/btraven00-seurat-0.2.3-100k-20261226T194002/results/metrics.parquet
+btraven00/seurat 0.2.3 (10a219d) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-seurat-0.2.3-100k-20261226T194002)
+OUTCOME {"outcome": "ok", "reason": "btraven00/seurat 0.2.3 (10a219d) plan 48e5c3f5 host 89c3856b 100k: ok (run btraven00-seurat-0.2.3-100k-20261226T194002)", "result": "btraven00/seurat/0.2.3/48e5c3f5/89c3856b/100k", "plan": "48e5c3f5", "host": "89c3856b", "run": "btraven00-seurat-0.2.3-100k-20261226T194002", "log": "<repo>/runs/btraven00-seurat-0.2.3-100k-20261226T194002/runner.log"}
