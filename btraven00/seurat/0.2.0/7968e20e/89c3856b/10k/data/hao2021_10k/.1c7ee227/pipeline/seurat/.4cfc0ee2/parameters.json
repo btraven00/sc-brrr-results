@@ -1,0 +1,1 @@
+{"cluster_flavor": "leiden", "module": "https://github.com/omni-scrna/seurat@d72242dd465b55d4ee90f1c23526705a1f759a5f", "n_components": 50, "n_neighbors": 15, "pca_solver": "approximate", "random_seed": 1, "replicates": 5, "resolution": 1.0, "seed_stride": 1, "stages": "pca=pca.R,knn=knn.R,cluster=cluster.R", "warmup_cells": 10000000}
