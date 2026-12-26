@@ -1,0 +1,42 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (95925638b9d56847, run btraven00-bixverse-0.1.2-100k-20261225T234311): not run again
+data_hao2021_100k_b25cafc4_pipeline_rsc_398fc907 (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_rsc_67dc960d (8 cores, 6144 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.1s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                433.9s     4289 / 6144   MB   1485MB     +0.8 MB    1.1GB
+pipeline_rsc_398fc907                        ok                 41.9s     4542 / 6144   MB   3702MB     -0.3 MB    5.9GB
+pipeline_rsc_67dc960d                        ok                 43.8s     4307 / 6144   MB   3624MB     -1.3 MB    5.9GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.0s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 30.6s      408 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.7s      268 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_reference_747f098f: memory grows 0.8 ± 0.9 MB per replicate; cap (6144 MB) in ~6368 more
+7/7 jobs ok -> <repo>/runs/baselines-rsc-20261226T0150-100k-20261226T015049/results
+shape: (41, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_ref                ┆ rsc       ┆ 13  ┆ 0.894451 │
+│ cluster_count_error    ┆ rsc       ┆ 13  ┆ 2.0      │
+│ contract_ok            ┆ reference ┆ 63  ┆ 1.0      │
+│ contract_ok            ┆ rsc       ┆ 39  ┆ 1.0      │
+│ cpu_s                  ┆ null      ┆ 3   ┆ 10.1     │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ vram_peak_mb           ┆ rsc       ┆ 2   ┆ 1458.9   │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.672   │
+│ walltime_s             ┆ rsc       ┆ 11  ┆ 2.548    │
+│ warmup_step_walltime_s ┆ rsc       ┆ 6   ┆ 7.3635   │
+│ warmup_walltime_s      ┆ rsc       ┆ 2   ┆ 18.9845  │
+└────────────────────────┴───────────┴─────┴──────────┘
+342 records -> <repo>/runs/baselines-rsc-20261226T0150-100k-20261226T015049/results/metrics.parquet
+baselines/rsc 20261226T0150 (11a3cd3) plan 7968e20e host 89c3856b 100k: ok (run baselines-rsc-20261226T0150-100k-20261226T015049)
+OUTCOME {"outcome": "ok", "reason": "baselines/rsc 20261226T0150 (11a3cd3) plan 7968e20e host 89c3856b 100k: ok (run baselines-rsc-20261226T0150-100k-20261226T015049)", "result": "baselines/rsc/20261226T0150/7968e20e/89c3856b/100k", "plan": "7968e20e", "host": "89c3856b", "run": "baselines-rsc-20261226T0150-100k-20261226T015049", "log": "<repo>/runs/baselines-rsc-20261226T0150-100k-20261226T015049/runner.log"}
