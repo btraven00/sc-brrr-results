@@ -1,0 +1,47 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f ... stored in the results (1f159efb4606d1a6, run btraven00-brisc-0.1.1-10k-20261226T181423): not run again
+data_hao2021_10k_1c7ee227_pipeline_scanpy_5c11ad84 (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_scanpy_8ae8f12e (8 cores, 6144 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_10k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_10k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.3s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 40.2s      924 / 6144   MB    610MB     +0.5 MB    1.1GB
+pipeline_scanpy_5c11ad84                     ok                 58.6s     1081 / 6144   MB    908MB     +7.8 MB    1.1GB
+pipeline_scanpy_8ae8f12e                     ok                 49.3s      997 / 6144   MB    857MB     +6.7 MB    1.1GB
+metrics_n_clusters_hao2021_10k_default       ok                  3.2s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.3s      271 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.3s      218 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_10k_3cc16333         ok                 14.1s      611 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_10k_639785fe       ok                 28.1s      683 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_10k_1c7ee227_pipeline_scanpy_5c11ad84: memory grows 7.8 ± 1.3 MB per replicate; cap (6144 MB) in ~686 more
+WARNING data_hao2021_10k_1c7ee227_pipeline_scanpy_8ae8f12e: memory grows 6.7 ± 1.8 MB per replicate; cap (6144 MB) in ~802 more
+9/9 jobs ok -> <repo>/runs/baselines-scanpy-20261227T0026-10k-20261227T002653/results
+shape: (78, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.350862 │
+│ ari_l1                 ┆ scanpy    ┆ 11  ┆ 0.35892  │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.447415 │
+│ ari_l2                 ┆ scanpy    ┆ 11  ┆ 0.455121 │
+│ ari_ref                ┆ scanpy    ┆ 13  ┆ 0.944198 │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ scanpy    ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.401    │
+│ walltime_s             ┆ scanpy    ┆ 11  ┆ 3.401    │
+│ warmup_step_walltime_s ┆ scanpy    ┆ 6   ┆ 3.413    │
+│ warmup_walltime_s      ┆ scanpy    ┆ 2   ┆ 29.7375  │
+└────────────────────────┴───────────┴─────┴──────────┘
+749 records -> <repo>/runs/baselines-scanpy-20261227T0026-10k-20261227T002653/results/metrics.parquet
+baselines/scanpy 20261227T0026 (11a3cd3) plan 48e5c3f5 host 89c3856b 10k: ok (run baselines-scanpy-20261227T0026-10k-20261227T002653)
+OUTCOME {"outcome": "ok", "reason": "baselines/scanpy 20261227T0026 (11a3cd3) plan 48e5c3f5 host 89c3856b 10k: ok (run baselines-scanpy-20261227T0026-10k-20261227T002653)", "result": "baselines/scanpy/20261227T0026/48e5c3f5/89c3856b/10k", "plan": "48e5c3f5", "host": "89c3856b", "run": "baselines-scanpy-20261227T0026-10k-20261227T002653", "log": "<repo>/runs/baselines-scanpy-20261227T0026-10k-20261227T002653/runner.log"}

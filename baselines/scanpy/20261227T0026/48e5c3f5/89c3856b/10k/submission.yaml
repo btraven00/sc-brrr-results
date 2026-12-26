@@ -1,0 +1,43 @@
+name: 'CPU baseline: omni-scrna/scanpy, PCA (arpack) -> kNN (pynndescent) -> Leiden
+  (igraph), fused'
+tool: scanpy
+runtime: python
+baseline: true
+repository:
+  url: https://github.com/btraven00/sc-brrr
+  commit: 11a3cd3
+  entrypoint: fuse
+requires_capabilities: []
+parameters:
+- module: https://github.com/omni-scrna/scanpy@9f2b818448a47a48dd7855d8fb4b77bc830ee9d4
+  stages: pca=pca.py,knn=knn.py,cluster=cluster.py
+  warmup_cells: 10000000
+  pca_solver: arpack
+  pca_n_components: 50
+  pca_dtype: float64
+  pca_dense: 'False'
+  pca_blas_threads: 0
+  knn_n_neighbors: 15
+  knn_flavor: umap
+  cluster_resolution: 1.0
+  cluster_flavor: igraph
+  cluster_partition_type: RBConfiguration
+  random_seed: 0
+  replicates: 6
+  seed_stride: 0
+- module: https://github.com/omni-scrna/scanpy@9f2b818448a47a48dd7855d8fb4b77bc830ee9d4
+  stages: pca=pca.py,knn=knn.py,cluster=cluster.py
+  warmup_cells: 10000000
+  pca_solver: arpack
+  pca_n_components: 50
+  pca_dtype: float64
+  pca_dense: 'False'
+  pca_blas_threads: 0
+  knn_n_neighbors: 15
+  knn_flavor: umap
+  cluster_resolution: 1.0
+  cluster_flavor: igraph
+  cluster_partition_type: RBConfiguration
+  random_seed: 1
+  replicates: 5
+  seed_stride: 1
