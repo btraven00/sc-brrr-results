@@ -1,0 +1,7 @@
+{"ts":"2026-12-26T14:09:20.717Z","event":"stage:pca","phase":"start","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.072Z","event":"stage:pca","phase":"end","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.072Z","event":"stage:knn","phase":"start","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.250Z","event":"stage:knn","phase":"end","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.250Z","event":"stage:cluster","phase":"start","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.277Z","event":"stage:cluster","phase":"end","pid":36,"host":"1a6766215c35"}
+{"ts":"2026-12-26T14:09:21.277Z","event":"warmup","phase":"end","pid":36,"host":"1a6766215c35"}
