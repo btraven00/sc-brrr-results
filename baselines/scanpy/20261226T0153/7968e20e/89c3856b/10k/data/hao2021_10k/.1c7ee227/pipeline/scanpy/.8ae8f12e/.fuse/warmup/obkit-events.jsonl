@@ -1,0 +1,13 @@
+{"ts":"2026-12-26T00:54:33.946Z","event":"stage:pca","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:34.749Z","event":"load","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:34.774Z","event":"load","phase":"end","pid":36,"host":"aab4872bac34","attrs":{"n_cells":9999,"n_genes":1991}}
+{"ts":"2026-12-26T00:54:34.774Z","event":"pca","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:36.769Z","event":"pca","phase":"end","pid":36,"host":"aab4872bac34","attrs":{"solver":"arpack","n_components":50}}
+{"ts":"2026-12-26T00:54:36.769Z","event":"write","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:36.769Z","event":"write","phase":"end","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:36.771Z","event":"stage:pca","phase":"end","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:54:36.771Z","event":"stage:knn","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:55:00.505Z","event":"stage:knn","phase":"end","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:55:00.506Z","event":"stage:cluster","phase":"start","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:55:00.728Z","event":"stage:cluster","phase":"end","pid":36,"host":"aab4872bac34"}
+{"ts":"2026-12-26T00:55:00.728Z","event":"warmup","phase":"end","pid":36,"host":"aab4872bac34"}
