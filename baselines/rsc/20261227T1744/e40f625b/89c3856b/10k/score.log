@@ -1,0 +1,45 @@
+hao2021_10k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_10k_1c7ee227 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_reference_747f098f (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_rsc_398fc907 (8 cores, 6144 MB, 20 min) ... ok
+data_hao2021_10k_1c7ee227_pipeline_rsc_67dc960d (8 cores, 6144 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_10k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_10k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_10k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_10k_1c7ee227                    ok                  3.5s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                 40.1s      924 / 6144   MB    598MB     +0.1 MB    1.1GB
+pipeline_rsc_398fc907                        ok                 25.7s     1653 / 6144   MB   2024MB     +0.2 MB    5.9GB
+pipeline_rsc_67dc960d                        ok                 25.1s     1638 / 6144   MB   2020MB     +3.3 MB    5.9GB
+metrics_n_clusters_hao2021_10k_default       ok                  3.3s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_10k_default         ok                  6.5s      271 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_10k_default              ok                  3.4s      218 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_10k_3cc16333         ok                 36.7s      611 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_10k_639785fe       ok                 44.1s      683 / 6144   MB      0MB           -    1.1GB
+9/9 jobs ok -> <repo>/runs/baselines-rsc-20261227T1744-10k-20261227T174437/results
+shape: (85, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.350862 │
+│ ari_l1                 ┆ rsc       ┆ 11  ┆ 0.365676 │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.447415 │
+│ ari_l2                 ┆ rsc       ┆ 11  ┆ 0.456148 │
+│ ari_ref                ┆ rsc       ┆ 13  ┆ 0.895297 │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ vram_peak_mb           ┆ rsc       ┆ 2   ┆ 990.9    │
+│ walltime_s             ┆ reference ┆ 20  ┆ 0.405    │
+│ walltime_s             ┆ rsc       ┆ 11  ┆ 0.516    │
+│ warmup_step_walltime_s ┆ rsc       ┆ 6   ┆ 6.823    │
+│ warmup_walltime_s      ┆ rsc       ┆ 2   ┆ 16.655   │
+└────────────────────────┴───────────┴─────┴──────────┘
+864 records -> <repo>/runs/baselines-rsc-20261227T1744-10k-20261227T174437/results/metrics.parquet
+baselines/rsc 20261227T1744 (81c6839) plan e40f625b host 89c3856b 10k: ok (run baselines-rsc-20261227T1744-10k-20261227T174437)
+OUTCOME {"outcome": "ok", "reason": "baselines/rsc 20261227T1744 (81c6839) plan e40f625b host 89c3856b 10k: ok (run baselines-rsc-20261227T1744-10k-20261227T174437)", "result": "baselines/rsc/20261227T1744/e40f625b/89c3856b/10k", "plan": "e40f625b", "host": "89c3856b", "run": "baselines-rsc-20261227T1744-10k-20261227T174437", "log": "<repo>/runs/baselines-rsc-20261227T1744-10k-20261227T174437/runner.log"}
