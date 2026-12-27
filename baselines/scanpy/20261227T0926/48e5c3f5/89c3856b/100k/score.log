@@ -1,0 +1,46 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (31605582186e5509, run btraven00-brisc-0.1.1-100k-20261226T182349): not run again
+data_hao2021_100k_b25cafc4_pipeline_scanpy_5c11ad84 (8 cores, 16384 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_scanpy_8ae8f12e (8 cores, 16384 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.3s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                436.5s     4281 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_scanpy_5c11ad84                     ok                216.3s     3430 / 16384  MB   1629MB     +9.0 MB    1.1GB
+pipeline_scanpy_8ae8f12e                     ok                186.1s     3266 / 16384  MB   1682MB     +2.7 MB    1.1GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.1s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 30.3s      408 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 10.8s      268 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                 94.1s     1541 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                331.5s     2502 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_scanpy_8ae8f12e: memory grows 2.7 ± 1.0 MB per replicate; cap (16384 MB) in ~5764 more
+9/9 jobs ok -> <repo>/runs/baselines-scanpy-20261227T0926-100k-20261227T092647/results
+shape: (78, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.250887 │
+│ ari_l1                 ┆ scanpy    ┆ 11  ┆ 0.247588 │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.355448 │
+│ ari_l2                 ┆ scanpy    ┆ 11  ┆ 0.351336 │
+│ ari_ref                ┆ scanpy    ┆ 13  ┆ 0.914518 │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ top_gene_jaccard       ┆ scanpy    ┆ 11  ┆ 1.0      │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.7325  │
+│ walltime_s             ┆ scanpy    ┆ 11  ┆ 25.846   │
+│ warmup_step_walltime_s ┆ scanpy    ┆ 6   ┆ 17.6905  │
+│ warmup_walltime_s      ┆ scanpy    ┆ 2   ┆ 51.844   │
+└────────────────────────┴───────────┴─────┴──────────┘
+749 records -> <repo>/runs/baselines-scanpy-20261227T0926-100k-20261227T092647/results/metrics.parquet
+baselines/scanpy 20261227T0926 (11a3cd3) plan 48e5c3f5 host 89c3856b 100k: ok (run baselines-scanpy-20261227T0926-100k-20261227T092647)
+OUTCOME {"outcome": "ok", "reason": "baselines/scanpy 20261227T0926 (11a3cd3) plan 48e5c3f5 host 89c3856b 100k: ok (run baselines-scanpy-20261227T0926-100k-20261227T092647)", "result": "baselines/scanpy/20261227T0926/48e5c3f5/89c3856b/100k", "plan": "48e5c3f5", "host": "89c3856b", "run": "baselines-scanpy-20261227T0926-100k-20261227T092647", "log": "<repo>/runs/baselines-scanpy-20261227T0926-100k-20261227T092647/runner.log"}
