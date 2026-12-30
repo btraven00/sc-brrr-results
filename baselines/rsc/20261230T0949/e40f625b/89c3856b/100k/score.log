@@ -1,0 +1,46 @@
+hao2021_100k.h5ad: in the cache, sha256 ok
+WARNING: no hardware counters in the jobs (Operation not permitted; perf_event_paranoid=4): cache thrashing under contention cannot be detected. Fix: sudo sysctl kernel.perf_event_paranoid=2
+setup (network on) ...
+data_hao2021_100k_b25cafc4 (2 cores, 6144 MB, 30 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_reference_747f098f ... stored in the results (31605582186e5509, run baselines-rsc-20261230T0032-100k-20261230T003233): not run again
+data_hao2021_100k_b25cafc4_pipeline_rsc_398fc907 (8 cores, 16384 MB, 20 min) ... ok
+data_hao2021_100k_b25cafc4_pipeline_rsc_67dc960d (8 cores, 16384 MB, 20 min) ... ok
+metrics_n_clusters_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_contract_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_ari_hao2021_100k_default (2 cores, 6144 MB, 30 min) ... ok
+metrics_primary_hao2021_100k_3cc16333 (1 cores, 6144 MB, 60 min) ... ok
+metrics_secondary_hao2021_100k_639785fe (1 cores, 6144 MB, 60 min) ... ok
+
+job                                          end                 wall     mem peak / cap    denet  growth/rep      env
+data_hao2021_100k_b25cafc4                   ok                  3.4s      818 / 6144   MB      0MB           -    220MB
+pipeline_reference_747f098f                  ok                433.9s     4282 / 16384  MB   1485MB     +0.6 MB    1.1GB
+pipeline_rsc_398fc907                        ok                 41.5s     4543 / 16384  MB   3419MB     +0.4 MB    5.9GB
+pipeline_rsc_67dc960d                        ok                 38.4s     4407 / 16384  MB   3418MB     +0.9 MB    5.9GB
+metrics_n_clusters_hao2021_100k_default      ok                  6.2s      218 / 6144   MB      0MB           -    1.1GB
+metrics_contract_hao2021_100k_default        ok                 31.1s      393 / 6144   MB      0MB           -    1.1GB
+metrics_ari_hao2021_100k_default             ok                 11.1s      269 / 6144   MB      0MB           -    1.1GB
+metrics_primary_hao2021_100k_3cc16333        ok                342.5s     1846 / 6144   MB      0MB           -    1.1GB
+metrics_secondary_hao2021_100k_639785fe      ok                550.3s     2874 / 6144   MB      0MB           -    1.1GB
+WARNING data_hao2021_100k_b25cafc4_pipeline_rsc_67dc960d: memory grows 0.9 ± 0.7 MB per replicate; cap (16384 MB) in ~15102 more
+9/9 jobs ok -> <repo>/runs/baselines-rsc-20261230T0949-100k-20261230T094909/results
+shape: (85, 4)
+┌────────────────────────┬───────────┬─────┬──────────┐
+│ metric                 ┆ method    ┆ n   ┆ median   │
+│ ---                    ┆ ---       ┆ --- ┆ ---      │
+│ str                    ┆ str       ┆ u32 ┆ f64      │
+╞════════════════════════╪═══════════╪═════╪══════════╡
+│ ari_l1                 ┆ reference ┆ 20  ┆ 0.250887 │
+│ ari_l1                 ┆ rsc       ┆ 11  ┆ 0.262762 │
+│ ari_l2                 ┆ reference ┆ 20  ┆ 0.355448 │
+│ ari_l2                 ┆ rsc       ┆ 11  ┆ 0.363315 │
+│ ari_ref                ┆ rsc       ┆ 13  ┆ 0.89133  │
+│ …                      ┆ …         ┆ …   ┆ …        │
+│ vram_peak_mb           ┆ rsc       ┆ 2   ┆ 1496.9   │
+│ walltime_s             ┆ reference ┆ 20  ┆ 13.7325  │
+│ walltime_s             ┆ rsc       ┆ 11  ┆ 2.422    │
+│ warmup_step_walltime_s ┆ rsc       ┆ 6   ┆ 7.3735   │
+│ warmup_walltime_s      ┆ rsc       ┆ 2   ┆ 19.035   │
+└────────────────────────┴───────────┴─────┴──────────┘
+864 records -> <repo>/runs/baselines-rsc-20261230T0949-100k-20261230T094909/results/metrics.parquet
+baselines/rsc 20261230T0949 (81c6839) plan e40f625b host 89c3856b 100k: ok (run baselines-rsc-20261230T0949-100k-20261230T094909)
+OUTCOME {"outcome": "ok", "reason": "baselines/rsc 20261230T0949 (81c6839) plan e40f625b host 89c3856b 100k: ok (run baselines-rsc-20261230T0949-100k-20261230T094909)", "result": "baselines/rsc/20261230T0949/e40f625b/89c3856b/100k", "plan": "e40f625b", "host": "89c3856b", "run": "baselines-rsc-20261230T0949-100k-20261230T094909", "log": "<repo>/runs/baselines-rsc-20261230T0949-100k-20261230T094909/runner.log"}
